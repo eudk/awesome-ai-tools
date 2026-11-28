@@ -1705,6 +1705,9 @@ This list includes a range of tools for AI-powered video generation, offering ca
 
 ---
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Open-source CLI and MCP tools for local short-video structure analysis, editable VFML projects, and costed variant scripts.
+
 # Sound Generation Tools
 
 [🔝 Back to Top](#top)
