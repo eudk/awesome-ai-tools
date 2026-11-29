@@ -1662,6 +1662,7 @@ This list includes a range of tools for AI-powered video generation, offering ca
     - Not fully open globally (limited rollout / controlled access)
     - Many public “Seedance” sites are wrappers, not official endpoints
 
+- [Seedance AI Video Generator](https://www.seeddance.io/) - Browser-based AI video generator with text-to-video and image-to-video; the first clip is free without login.
 - [Sora](https://www.sora.com) - AI video generation platform from OpenAI. RIP
 - [Synthesia](https://www.synthesia.io) - AI video generation platform.
 - [RunwayML](https://runwayml.com) - AI toolkit for artists and creators.
