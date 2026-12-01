@@ -2111,6 +2111,7 @@ This section covers some of the most advanced software platforms for working wit
 - **[Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups)** - A curated list of bootstrapped, pre-seed, and angel-funded AI products built by independent founders.
 
 - **[Gemini Omni Prompts](https://geminiomniprompts.org/)** - Source-cited prompt library for Google's Gemini Omni video model. Free, no signup.
+- **[Tool Dock](https://tooldockbox.com/)** - Curated directory of 72 specialist AI tools (strictly zero ChatGPT wrappers or waitlist pages) paired with 75+ zero-upload offline-capable browser utilities (PDF, image, audio, dev tools) and 680 verified free/open-source resources.
 
 ---
 ## SEO related tools
