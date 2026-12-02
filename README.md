@@ -2111,6 +2111,7 @@ This section covers some of the most advanced software platforms for working wit
 - **[Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups)** - A curated list of bootstrapped, pre-seed, and angel-funded AI products built by independent founders.
 
 - **[Gemini Omni Prompts](https://geminiomniprompts.org/)** - Source-cited prompt library for Google's Gemini Omni video model. Free, no signup.
+- **[ToolWorthy](https://www.toolworthy.ai/)** - AI software directory with task and industry guides, feature and pricing comparisons, and product alternatives; free browsing with separate paid maker listings.
 
 ---
 ## SEO related tools
