@@ -1334,6 +1334,7 @@ A growing landscape of open-source personal agents, agent frameworks, and multi-
 - [Aurcue](https://www.aurcue.com) - AI personal aesthetic assistant that turns one photo into practical guidance for colors, outfits, hairstyles, glasses, and daily style decisions.
 
 - [Letterfork](https://letterfork.com) - AI rewrites a newsletter into 7 platform-native social posts (LinkedIn, X, Bluesky, Substack Notes, Threads, Instagram, Reddit) in your own writing voice. Voice cloning learns from your past writing; no auto-publishing.
+- [Invisipilot](https://invisipilot.com) - Live AI interview assistant and free ATS resume score checker for Zoom, Google Meet, Microsoft Teams, and phone calls. Generates resume-and-JD-grounded answers, Glance visual diagrams/code cards, and supports 18 languages. Free 30-minute trial, no card required. Disclosure: submitted by the maker.
 
 
 
