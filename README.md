@@ -1702,6 +1702,7 @@ This list includes a range of tools for AI-powered video generation, offering ca
 - [Shortodella](https://shortodella.com) - AI graphics platform with a canvas editor for image generation, video creation, chat-based editing, and background removal. Free tier available.
 - [HeyVid](https://heyvid.ai) - All-in-one AI video and image generator.
 - [UGCFast](https://ugcfast.ai) - AI UGC video ad generator with 300+ AI actors and 35+ languages, built for performance marketers shipping TikTok, Reels, and Meta ads.
+- [MakeTrend](https://maketrend.video) - Pay-per-clip viral AI video trend generator (90+ templates including No Scrubs AI, Cow Shaking Head AI, Charlie Brown Christmas AI) from $0.99, 480p–1080p MP4 with original audio, no subscription or watermark.
 
 ---
 
