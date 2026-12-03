@@ -2009,6 +2009,7 @@ A selection of platforms offering API integration for various AI applications an
 - [traceAI](https://github.com/future-agi/traceAI) - Open-source OpenTelemetry-native tracing framework for LLM and AI agent applications. Auto-instruments 20+ frameworks (OpenAI, Anthropic, LangChain, LlamaIndex, CrewAI, Bedrock).
 - [ai-evaluation](https://github.com/future-agi/ai-evaluation) - Open-source LLM evaluation framework with 50+ metrics, LLM-as-Judge, guardrail scanners (jailbreak, PII, injection), and AutoEval pipelines with CI/CD support.
 - [Future AGI](https://github.com/future-agi/future-agi) - Open-source self-hostable end-to-end LLMOps platform unifying tracing, evals, simulations, datasets, gateway, and guardrails.
+- [UncensoredLabs](https://uncensoredlabs.dev) - Privacy-first OpenAI-compatible API gateway and Hosted Chat for uncensored and abliterated frontier models (DeepSeek, GLM, Kimi, MiniMax) with zero prompt/response retention, anonymous Account Key signup, Stealth Mode, crypto payments, and pay-as-you-go pricing.
 ---
 
 ## 🛠️ GITHUB REPOS
