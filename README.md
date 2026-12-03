@@ -1663,6 +1663,7 @@ This list includes a range of tools for AI-powered video generation, offering ca
     - Many public “Seedance” sites are wrappers, not official endpoints
 
 - [Sora](https://www.sora.com) - AI video generation platform from OpenAI. RIP
+- [Clipping AI](https://clippingai.org/) - AI excerpt selection, transcript-based editing, and captions for turning long videos into short clips; free tier available.
 - [Synthesia](https://www.synthesia.io) - AI video generation platform.
 - [RunwayML](https://runwayml.com) - AI toolkit for artists and creators.
 - [Deep Video Portraits](https://www.graphics.stanford.edu/projects/deepvideo) - AI-driven facial reenactment in videos.
