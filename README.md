@@ -1306,6 +1306,7 @@ A growing landscape of open-source personal agents, agent frameworks, and multi-
 - [Todoist](https://todoist.com/) - Task Management
 - [WritBase](https://github.com/Writbase/writbase) - AI Agent Task Management
 - [Grammarly](https://www.grammarly.com/) - Writing Assistant
+- [Hinge MCP](https://f0rr0.github.io/hinge-mcp/) - A free local AI dating assistant for reviewing Hinge profile prompts, drafting replies in your voice, and revisiting quiet chats.
 - [Canva](https://www.canva.com/) - Easy Graphic Design
 - [MindMap AI](https://mindmapai.app/text-summarizer) - AI-powered visual mind mapping
 - [aimatchpro](https://aimatch.pro/) - Platform to search for Aitools
