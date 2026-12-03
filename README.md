@@ -992,6 +992,7 @@ JetBrains makes the most popular IDEs for professional developers, and students 
 These are special collections of offers, trials, and credits specifically for students interested in AI.
 
 - **[AI Engineer Pack](https://www.aiengineerpack.com/)**: A curated bundle of offers from various AI companies, which has previously included extended free trials for services like ElevenLabs and Perplexity Pro.
+- **[Refto](https://refto.one)**: Local-first reference library for macOS (images, videos, audio, PDFs, web pages) with on-device AI visual, semantic, color, and OCR search, Notch Shelf, Chrome & Safari extensions, and a built-in MCP server (plus a free web design inspiration gallery at [refto.one/explore](https://refto.one/explore)).
 - **[AI Student Pack](https://aistudentpack.com/waitlist)**: A new upcoming pack focused on providing students with the essential AI tools for their education. Currently on a waitlist.
 
 ---
