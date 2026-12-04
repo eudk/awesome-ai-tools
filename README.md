@@ -1384,6 +1384,7 @@ The following are online platforms where you can rent GPU resources, ideal for r
 11. **Cite This For Me** - Automated bibliography and citation creator.
 12. **SEOquake** - SEO analysis with AI insights.
 13. **Keyword Surfer** - Content research and AI-powered SEO.
+14. [**AI Job Copilot by Tivrin**](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) - 1-click AI job application autofill, tailored resumes, inline answer writer, and tracker across Workday, Greenhouse, and company career portals ([tivrin.com](https://tivrin.com)).
 14. **Panda 5** - News reader with AI-curated content.
 15. **Clever Ads** - AI-driven advertising insights.
 16. **Gorgias Templates** - Automated email templates.
