@@ -1334,6 +1334,7 @@ A growing landscape of open-source personal agents, agent frameworks, and multi-
 - [Aurcue](https://www.aurcue.com) - AI personal aesthetic assistant that turns one photo into practical guidance for colors, outfits, hairstyles, glasses, and daily style decisions.
 
 - [Letterfork](https://letterfork.com) - AI rewrites a newsletter into 7 platform-native social posts (LinkedIn, X, Bluesky, Substack Notes, Threads, Instagram, Reddit) in your own writing voice. Voice cloning learns from your past writing; no auto-publishing.
+- [OnCrew](https://oncrew.ai) - 24/7 AI phone receptionist and safety-first emergency triage for home-service contractors (HVAC, plumbing, electrical, roofing, and 10 adjacent trades). Answers in your company's name, live-transfers urgent jobs, texts/emails summaries with recordings, and includes a free 14-trade phone audit and CC-BY-4.0 pricing benchmark. Live demo line: (213) 319-5075. Disclosure: submitted by the founder.
 
 
 
