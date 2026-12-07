@@ -1303,6 +1303,7 @@ A growing landscape of open-source personal agents, agent frameworks, and multi-
 - [Monday.com](https://monday.com/) - Work Operating System
 - [RescueTime](https://www.rescuetime.com/) - Time Management
 - [Kitmul](https://kitmul.com) - 100+ Free AI-Powered Browser Tools (PDF, Image, Video, Text, Developer utilities). Privacy-first, no signup required.
+- [PodLocal](https://github.com/JinghaoZhao/podlocal) - Open-source local-first Podwise alternative with Apple Silicon MLX & cross-platform faster-whisper/Docker ASR, interactive Web Reader with Ask-Episode citations, RSS/OPML auto-watch, and Obsidian/Notion export.
 - [Todoist](https://todoist.com/) - Task Management
 - [WritBase](https://github.com/Writbase/writbase) - AI Agent Task Management
 - [Grammarly](https://www.grammarly.com/) - Writing Assistant
