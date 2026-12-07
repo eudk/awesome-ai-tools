@@ -1872,6 +1872,7 @@ A collection of AI-powered tools specifically designed for photo editing and enh
 12. [PicsArt](https://picsart.com) - Editing, collage making, and drawing.
 13. [Snapseed](https://snapseed.online) - Advanced photo editing app.
 14. [Polarr](https://www.polarr.com) - AI photo editor for creators.
+15. [Pixmint](https://pixmint.ai) - Multi-model AI photo editor with face preservation, 3-model side-by-side comparison, flat-lay fashion lookbooks, and 18-language in-image text translation.
 15. [BeFunky](https://www.befunky.com) - Photo editing and graphic design.
 16. [VSCO](https://www.vsco.co) - Photography and editing tools.
 17. [YouCam Makeup](https://www.perfectcorp.com/consumer/apps/ymk) - Makeup and beauty editor.
