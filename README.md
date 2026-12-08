@@ -1369,6 +1369,8 @@ The following are online platforms where you can rent GPU resources, ideal for r
 
 [🔝 Back to Top](#top)
 
+- [Cling AI](https://cling-ai.com/photo-to-video) - Browser-based AI photo-to-video generator, virtual outfit try-on studio, and portrait generator.
+
 ## AI-Focused Extensions
 
 1. **Grammarly** - AI-powered writing assistant.
@@ -1913,6 +1915,7 @@ A collection of AI-powered tools specifically designed for photo editing and enh
 24. [Generrated](https://generrated.com/) - A platform for exploring and creating AI-generated art.
 25. [Artist refference Spreadsheet](https://docs.google.com/spreadsheets/d/1h6H2CqjLdZMbLjlz6EHwemfO4fkIzAfWtjRAMSa2KHE/edit#gid=0) - A comprehensive Google Spreadsheet with refferences of artist styles
 26. [Midjourney Sref](https://sref-midjourney.com/) - A huge collection of 4700+ sref codes for Midjourney.
+27. [AI Photo-to-Video & Virtual Try-On Prompt Playbook](https://zhuweiwei666.github.io/ai-video-prompt-playbook/) - Open-source interactive prompt builder and camera-motion reference for image-to-video and virtual try-on models.
 
 ---
 
