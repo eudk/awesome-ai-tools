@@ -1632,6 +1632,7 @@ This list highlights a selection of image generation tools, featuring advanced A
 [🔝 Back to Top](#top)
 
 - [Comicory](https://www.comicory.com) - AI comic generator that produces multi-panel stories with character consistency across frames.
+- [TwistFate](https://zerobox.fastmesh.dev/app/twist-drama-unlock) - Interactive branching neo-noir thriller in the browser with three free playable chapters and a custom AI ending generator shaped by player choices.
 
 ---
 
