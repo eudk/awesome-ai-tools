@@ -1119,6 +1119,7 @@ This section covers the latest AI-driven robots, ranging from quadruped robotic 
 - [Palette FM](https://palette.fm/) - AI for color management on images.
 - [HeyGen](https://www.heygen.com/) - AI platform for video generation.
 - [Phrasly AI](https://phrasly.ai/) - AI tool to humanize text.
+- [EndSchool](https://endschool.today) - AI text humanizer with real-time detection scoring from Pangram's API, showing the actual detection percentage before and after rewriting.
 - [Generated Photos](https://generated.photos/) - AI for generating human-like images.
 - [Scribble Diffusion](https://scribblediffusion.com/) - AI that generates images from drawings.
 - [Jasper AI](https://www.jasper.ai/) - Broad AI tool for various applications.
