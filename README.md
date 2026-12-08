@@ -1696,6 +1696,7 @@ This list includes a range of tools for AI-powered video generation, offering ca
 - [Videobolt](https://www.videobolt.net) - AI-assisted video maker.
 - [Promo.com](https://promo.com) - AI-driven video creation tool.
 - [ShortsKit.ai](https://shortskit.ai) - AI-powered platform for creating short-form videos
+- [VideoTranslator](https://videotranslator.co/) - Browser-based AI video translator with editable sentence subtitles, multi-speaker dubbing, optional lip sync, and MP4/SRT/VTT exports across 78 languages.
 - [MaxVideoAI](https://maxvideoai.com) - Multi-engine AI video generation hub (Sora, Veo, Wan, Kling, LTX…).
 - [TubePrompter](https://tubeprompter.com) - Free AI tool that converts YouTube, TikTok, and Instagram videos into optimized prompts for Sora, Veo, Midjourney, Runway Gen-3, Stable Diffusion, and other AI generators.
 - [ClipSpeedAI](https://clipspeed.ai) - AI-powered video clipping that automatically finds and extracts the best highlight moments from long-form videos for streamers and content creators.
