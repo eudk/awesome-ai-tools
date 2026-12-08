@@ -1260,6 +1260,8 @@ A growing landscape of open-source personal agents, agent frameworks, and multi-
 - **[TweetClaw](https://github.com/Xquik-dev/tweetclaw)** - OpenClaw plugin and npm package for X/Twitter automation: search tweets and replies, post tweets and replies, export followers, manage media, monitor tweets, webhooks, and giveaway draws. Install with `openclaw plugins install @xquik/tweetclaw`.
 
 
+- **[nib](https://github.com/getnib/nib)** — Minimal single-file Rust AI agent kernel (`1,049` core LOC, `3` crates, `2.26 MB`, MIT) with one `bash` tool, live model-editable `transcript.json`, cost meter, and self-editable `.nib/bin/` swarm scripts for Anthropic, OpenAI, and local Ollama/vLLM models.
+
 ---
 ## AI Agent Tools
 
