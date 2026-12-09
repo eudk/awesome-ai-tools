@@ -1259,6 +1259,8 @@ A growing landscape of open-source personal agents, agent frameworks, and multi-
 
 - **[TweetClaw](https://github.com/Xquik-dev/tweetclaw)** - OpenClaw plugin and npm package for X/Twitter automation: search tweets and replies, post tweets and replies, export followers, manage media, monitor tweets, webhooks, and giveaway draws. Install with `openclaw plugins install @xquik/tweetclaw`.
 
+- **[Meldom](https://meldom.com/)** — Desktop app (Apple Silicon Mac and Windows) that runs coding agents such as Claude Code, Codex and OpenCode in parallel, each in its own isolated workspace, with a diff review before changes are merged. Paid, one-time purchase.
+
 
 ---
 ## AI Agent Tools
