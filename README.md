@@ -1913,6 +1913,7 @@ A collection of AI-powered tools specifically designed for photo editing and enh
 24. [Generrated](https://generrated.com/) - A platform for exploring and creating AI-generated art.
 25. [Artist refference Spreadsheet](https://docs.google.com/spreadsheets/d/1h6H2CqjLdZMbLjlz6EHwemfO4fkIzAfWtjRAMSa2KHE/edit#gid=0) - A comprehensive Google Spreadsheet with refferences of artist styles
 26. [Midjourney Sref](https://sref-midjourney.com/) - A huge collection of 4700+ sref codes for Midjourney.
+27. [RSP Editing AI](https://rspeditingai.com/) - Independent library of copy-ready RSP-style AI photo editing prompts, grouped by scene and style, with a prompt builder.
 
 ---
 
@@ -2119,6 +2120,7 @@ This section covers some of the most advanced software platforms for working wit
 - **[PromptEden](https://www.prompteden.com)** - AEO (Answer Engine Optimization) monitoring. Tracks how ChatGPT, Claude, Gemini, Perplexity, Copilot, and Grok describe your brand and which competitors they recommend instead, across 9+ AI platforms refreshed daily.
 
 - [AI Visibility Monitor](https://github.com/WorkSmartAI-alt/ai-visibility-monitor) - Open-source Python toolkit that tracks whether ChatGPT, Claude, and Perplexity cite your site. MIT license, runs locally on your credentials.
+- [GeoToolkit AI](https://geotoolkitai.com/) - Free AI visibility checker that validates llms.txt, checks AI crawler access in robots.txt, and tests whether AI answers mention a brand.
 
 ---
 ## Unsorted category
