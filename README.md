@@ -1,4 +1,4 @@
-[![Awesome](https://img.shields.io/badge/Awesome-AI-000000.svg?logo=github&labelColor=24292e)](#)
+ [![Awesome](https://img.shields.io/badge/Awesome-AI-000000.svg?logo=github&labelColor=24292e)](#)
 ![GitHub Stars](https://img.shields.io/github/stars/eudk/awesome-ai-tools?style=social)
 ![GitHub Forks](https://img.shields.io/github/forks/eudk/awesome-ai-tools?style=social)
 ![GitHub Contributors](https://img.shields.io/github/contributors/eudk/awesome-ai-tools)
@@ -1334,6 +1334,8 @@ A growing landscape of open-source personal agents, agent frameworks, and multi-
 - [Aurcue](https://www.aurcue.com) - AI personal aesthetic assistant that turns one photo into practical guidance for colors, outfits, hairstyles, glasses, and daily style decisions.
 
 - [Letterfork](https://letterfork.com) - AI rewrites a newsletter into 7 platform-native social posts (LinkedIn, X, Bluesky, Substack Notes, Threads, Instagram, Reddit) in your own writing voice. Voice cloning learns from your past writing; no auto-publishing.
+- **[Cleaning AI Text](https://cleaningaitext.com/)** - Free 100% client-side tool to clean invisible Unicode characters, zero-width spaces, and formatting artifacts from AI-generated text (ChatGPT, Claude, etc.).
+- **[Screen Ratio Calculator](https://screenratiocalculator.com)** - Free client-side aspect ratio, resolution, and DPI calculator for designers, developers, and video editors.
 
 
 
