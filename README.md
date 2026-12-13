@@ -1151,6 +1151,10 @@ This section covers the latest AI-driven robots, ranging from quadruped robotic 
 - [Free AI Tools JP](https://free-ai-tools.jp) - Curated directory of 63 free AI tools for Japanese users (text generation, image generation, transcription, contract review), no signup required.
 - [Free Tegami Tools JP](https://free-tegami-tools.jp) - 65 AI tools for Japanese ceremonial and business writing (wedding speeches, eulogies, new-year greetings, business correspondence).
 - [bestAIpacks](https://bestaipacks.com) - Curated directory of AI tools by category with hand-reviewed picks and pricing.
+- [Hookcut MCP](https://github.com/CancelYourSaas/hookcut-mcp) - Free MIT MCP server that turns long videos into branded, captioned vertical shorts; your AI picks the moments and it renders on your machine (`npx -y @cancelyoursaas/hookcut-mcp`, needs `uv`).
+- [Slidecut MCP](https://github.com/CancelYourSaas/slidecut-mcp) - Free MIT MCP server that makes TikTok/Instagram photo slideshows; your AI writes the slides and slidecut renders them (`npx -y @cancelyoursaas/slidecut-mcp`, needs `uv`).
+- [AI Detector MCP](https://github.com/CancelYourSaas/ai-detector) - Free MIT MCP server, CLI and git-push gate that flags AI-sounding copy in sites and repos with explainable tell rules plus a local open-weights classifier (`npx -y @cancelyoursaas/ai-detector`).
+- [X MCP](https://github.com/CancelYourSaas/x-mcp) - Free MIT MCP server that finds top posts and reply opportunities on X, then drafts, schedules and posts through a Chrome extension in your own logged-in browser (`npx -y @cancelyoursaas/x-mcp`).
 
 ---
 ## 🦞 OpenClaw Ecosystem
@@ -2119,6 +2123,8 @@ This section covers some of the most advanced software platforms for working wit
 - **[PromptEden](https://www.prompteden.com)** - AEO (Answer Engine Optimization) monitoring. Tracks how ChatGPT, Claude, Gemini, Perplexity, Copilot, and Grok describe your brand and which competitors they recommend instead, across 9+ AI platforms refreshed daily.
 
 - [AI Visibility Monitor](https://github.com/WorkSmartAI-alt/ai-visibility-monitor) - Open-source Python toolkit that tracks whether ChatGPT, Claude, and Perplexity cite your site. MIT license, runs locally on your credentials.
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - Free MIT MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-readiness/AI-visibility checks across ChatGPT, Claude and Perplexity (`npx -y @cancelyoursaas/seo-mcp`).
+- [Publishr MCP](https://github.com/CancelYourSaas/publishr-mcp) - Free MIT MCP server that writes, scores and publishes SEO articles from Claude to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook (`npx -y @cancelyoursaas/publishr-mcp`, needs `uv`).
 
 ---
 ## Unsorted category
