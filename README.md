@@ -2120,6 +2120,8 @@ This section covers some of the most advanced software platforms for working wit
 
 - [AI Visibility Monitor](https://github.com/WorkSmartAI-alt/ai-visibility-monitor) - Open-source Python toolkit that tracks whether ChatGPT, Claude, and Perplexity cite your site. MIT license, runs locally on your credentials.
 
+- [LaunchFilter](https://launchfilter.com) - Audited database of 845+ startup, SaaS, and AI directories with verified Domain Rating, traffic, link attributes, and badge requirements, plus a stateless MCP server (`https://launchfilter.com/mcp`) for AI agent workflows.
+
 ---
 ## Unsorted category
 This section introduces the latest AI tools that are gaining popularity and have not yet been widely featured in existing lists. Some of them very new
