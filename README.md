@@ -1118,6 +1118,7 @@ This section covers the latest AI-driven robots, ranging from quadruped robotic 
 - [ClipDrop](https://clipdrop.co/) - AI tool for image capturing and editing.
 - [Palette FM](https://palette.fm/) - AI for color management on images.
 - [HeyGen](https://www.heygen.com/) - AI platform for video generation.
+- [Santa Says](https://personalizedsantavideo.io/) - Privacy-first 35mm-style personalized Santa video generator with free full-script editing, name pronunciation control, zero child photo uploads, and one-time pricing (5 languages + free printable Christmas tools).
 - [Phrasly AI](https://phrasly.ai/) - AI tool to humanize text.
 - [Generated Photos](https://generated.photos/) - AI for generating human-like images.
 - [Scribble Diffusion](https://scribblediffusion.com/) - AI that generates images from drawings.
