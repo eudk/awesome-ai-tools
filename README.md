@@ -1705,6 +1705,8 @@ This list includes a range of tools for AI-powered video generation, offering ca
 
 ---
 
+- **[WeryAI](https://www.weryai.com/ai-video)** — All-in-one AI video and image workbench with multi-model generation (Seedance 2.5, Kling 3.0, Veo 3.1, Runway Gen-4.5, Sora 2, GPT Image 2.6 GIF) plus dedicated tools for [AI Video Extender](https://www.weryai.com/ai-video-extender), [Video Outpainting](https://www.weryai.com/video-outpainting), Video to Anime, Subtitle Remover, and 4K Video Upscaling.
+
 # Sound Generation Tools
 
 [🔝 Back to Top](#top)
