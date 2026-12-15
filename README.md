@@ -2184,6 +2184,7 @@ This section introduces the latest AI tools that are gaining popularity and have
 - **[Scribe AI](https://scribehow.com/)** - An AI tool that automatically generates process documentation, making it easier to create SOPs and training materials.
 - **[D-ID](https://www.d-id.com/)** - A creative AI tool specializing in creating animated videos and images from still photos using advanced deep learning techniques.
 - **[Regie.ai](https://www.regie.ai/)** - AI writing tool specifically designed for sales teams to automate and enhance email campaigns and sales communications.
+- **[Autotouch AI](https://www.autotouch.ai)** - AI-first sales engagement platform for B2B sales teams with account research agents, verified contact enrichment, multichannel sequences, and a hosted MCP server.
 - **[Pixray](https://pixray.github.io/)** - A text-to-image AI generator that offers customization and unique art styles, perfect for artists and creators.
 - **[Scenario GG](https://www.scenario.gg/)** - AI platform tailored for game developers to create custom assets and environments using generative models.
 - **[Durable](https://durable.co/)** - AI-powered website builder that can create a functional website in under a minute, focusing on simplicity and speed.
