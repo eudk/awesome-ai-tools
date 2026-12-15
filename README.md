@@ -1802,6 +1802,7 @@ A selection of AI tools specialized in voice recognition, synthesis, and process
 8. [Play.ht](https://play.ht) - AI voice generators for text-to-speech.
 9. [Speechify](https://www.speechify.com) - Text-to-speech for personal use.
 10. [Modulate](https://modulate.ai) - AI for voice skins and voice chat.
+11. [Phoneline](https://phoneline.ai) - 24/7 AI phone receptionist for small businesses, trades, restaurants, and online stores; trains from any website in 60 seconds ($19/mo for 300 minutes, 30-day free trial).
 11. [Replica Studios](https://replicastudios.com) - AI voice actors for games and VR.
 12. [WellSaid Labs](https://wellsaidlabs.com) - Studio-quality AI voice.
 13. [CereProc](https://www.cereproc.com) - Text-to-speech solutions with character.
