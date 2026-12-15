@@ -1387,6 +1387,7 @@ The following are online platforms where you can rent GPU resources, ideal for r
 14. **Panda 5** - News reader with AI-curated content.
 15. **Clever Ads** - AI-driven advertising insights.
 16. **Gorgias Templates** - Automated email templates.
+17. **[Remedy](https://getremedyapp.com)** - Plain-English AI feed filter and local NSFW shield for X, YouTube, Reddit, Instagram, and Facebook (free local YouTube Shorts, 0ms X spam-bot, and 47K-domain adult blockers + optional ZDR AI Vision).
 
 
 ---
