@@ -2112,6 +2112,8 @@ This section covers some of the most advanced software platforms for working wit
 
 - **[Gemini Omni Prompts](https://geminiomniprompts.org/)** - Source-cited prompt library for Google's Gemini Omni video model. Free, no signup.
 
+- **[SkipWaitlist](https://skipwaitlist.com/)** - Free community exchange for spare AI invite codes and referral links across 43 invite-gated and referral-perk AI services; a code is revealed only after someone claims it. (Disclosure: I maintain it.)
+
 ---
 ## SEO related tools
 - If your tool is related to SEO feel free to insert it here
