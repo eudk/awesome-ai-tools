@@ -1606,6 +1606,7 @@ This list highlights a selection of image generation tools, featuring advanced A
 - [Eye Type Detector](https://eyeshapedetector.app/) - Eye Shape Detector with AI|Finder eye shape
 - [Shortodella](https://shortodella.com) - AI graphics platform with a canvas editor for image generation, video creation, chat-based editing, and background removal. Free tier available.
 - [prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) - MCP server that routes image generation prompts across 30+ models (Flux, DALL-E, Stable Diffusion, etc). Zero API key required for first run via free tiers. `npm install -g prompt-to-asset`.
+- [Klarviz](https://klarviz.app) - AI-powered room and garden renovation visualizer. Upload a photo, describe changes, and generate photorealistic before/after renderings. Freemium, Pro at €19/month.
 
 
 ---
@@ -2219,3 +2220,4 @@ This section introduces the latest AI tools that are gaining popularity and have
     <img src="https://api.star-history.com/chart?repos=eudk/awesome-ai-tools&type=date&legend=top-left" alt="Star History Chart" />
   </a>
 </p>
+
