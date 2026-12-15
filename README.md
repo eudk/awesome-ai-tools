@@ -2111,6 +2111,7 @@ This section covers some of the most advanced software platforms for working wit
 - **[Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups)** - A curated list of bootstrapped, pre-seed, and angel-funded AI products built by independent founders.
 
 - **[Gemini Omni Prompts](https://geminiomniprompts.org/)** - Source-cited prompt library for Google's Gemini Omni video model. Free, no signup.
+- **[ClickJoy](https://clickjoy.app)** - Independent, browser-local reference and calculator hub tracking Google AI plan pricing across 35 markets, AI coding plan comparisons, `agy` CLI flags, MCP config conversion, and dated Gemini API price changes. Free, no signup.
 
 ---
 ## SEO related tools
