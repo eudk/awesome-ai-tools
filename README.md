@@ -1849,6 +1849,7 @@ AI tools for enhancing media quality, such as upscaling images or videos, and sp
 18. [Neural Love](https://neural.love) - AI for video and photo enhancement.
 19. [AVCLabs Video Enhancer AI](https://www.avclabs.com/video-enhancer-ai) - Improve video quality using AI.
 20. [Cre8tiveAI](https://cre8tiveai.com) - AI for image quality enhancement.
+21. [Images Upscale](https://www.images-upscale.com/en/image-upscaler) - Browser-based 2x/4x AI image upscaler that preserves 32-bit PNG transparency, batch-exports up to 50 images, and includes a free lossless 300/600 DPI converter.
 
 ---
 
