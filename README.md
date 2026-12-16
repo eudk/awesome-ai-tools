@@ -1702,6 +1702,7 @@ This list includes a range of tools for AI-powered video generation, offering ca
 - [Shortodella](https://shortodella.com) - AI graphics platform with a canvas editor for image generation, video creation, chat-based editing, and background removal. Free tier available.
 - [HeyVid](https://heyvid.ai) - All-in-one AI video and image generator.
 - [UGCFast](https://ugcfast.ai) - AI UGC video ad generator with 300+ AI actors and 35+ languages, built for performance marketers shipping TikTok, Reels, and Meta ads.
+- [Magi AI Video Generator](https://magiaivideogenerator.com) - Independent multi-model AI video studio uniting 16 hosted models (MAGI-2, Veo 3.1, Kling 4.0, Seedance 2.5, Wan 3.0, MiniMax H3, Grok Imagine 1.5) with upfront credit quotes, watermark-free MP4 exports, and never-expiring credit packs starting at $4.90.
 
 ---
 
