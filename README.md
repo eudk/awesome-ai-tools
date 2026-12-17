@@ -1151,6 +1151,7 @@ This section covers the latest AI-driven robots, ranging from quadruped robotic 
 - [Free AI Tools JP](https://free-ai-tools.jp) - Curated directory of 63 free AI tools for Japanese users (text generation, image generation, transcription, contract review), no signup required.
 - [Free Tegami Tools JP](https://free-tegami-tools.jp) - 65 AI tools for Japanese ceremonial and business writing (wedding speeches, eulogies, new-year greetings, business correspondence).
 - [bestAIpacks](https://bestaipacks.com) - Curated directory of AI tools by category with hand-reviewed picks and pricing.
+- [LLM Models Tracker](https://apify.com/datarelay/llm-models-tracker) - Hosted tool that exports prices per million tokens, context windows and capabilities of 450+ LLMs from OpenRouter, with alerts when a price passes your threshold. Paid per result.
 
 ---
 ## 🦞 OpenClaw Ecosystem
