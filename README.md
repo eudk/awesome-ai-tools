@@ -1642,6 +1642,8 @@ This list highlights a selection of image generation tools, featuring advanced A
 This list includes a range of tools for AI-powered video generation, offering capabilities from video editing to creating entirely new video content with AI.
 
 
+- **[ClipMe](https://clipme.com)** — AI video clipping platform built for long Kick, Twitch, and YouTube VODs (up to 13 hours per stream) and automated 24-hour live batch clipping into 1080p vertical, split-cam, and 16:9 clips.
+
 - **[Seedance 2.0 (ByteDance)](https://seed.bytedance.com/en/seedance)** — Multimodal AI video generation model (text, image, video, audio)
   - Supports **multi-shot cinematic video generation with native audio and scene control**
   - Designed for **high-quality, controllable video workflows (Sora / Veo competitor)**  
