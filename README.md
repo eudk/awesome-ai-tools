@@ -1632,6 +1632,7 @@ This list highlights a selection of image generation tools, featuring advanced A
 [🔝 Back to Top](#top)
 
 - [Comicory](https://www.comicory.com) - AI comic generator that produces multi-panel stories with character consistency across frames.
+- [Manye AI](https://manye.cc) - Online novel-to-comic workbench with 366 comic styles, character visual locking, and 8-field storyboarding.
 
 ---
 
