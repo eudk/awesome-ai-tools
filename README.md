@@ -1334,6 +1334,7 @@ A growing landscape of open-source personal agents, agent frameworks, and multi-
 - [Aurcue](https://www.aurcue.com) - AI personal aesthetic assistant that turns one photo into practical guidance for colors, outfits, hairstyles, glasses, and daily style decisions.
 
 - [Letterfork](https://letterfork.com) - AI rewrites a newsletter into 7 platform-native social posts (LinkedIn, X, Bluesky, Substack Notes, Threads, Instagram, Reddit) in your own writing voice. Voice cloning learns from your past writing; no auto-publishing.
+- [Unlect](https://unlect.xyz) - AI writing humanizer and remote MCP server (`unlect.xyz/mcp`) that rewrites stiff AI drafts into natural prose up to 2,500 words per run while keeping meaning and citations intact. 1,000 free words/day.
 
 
 
