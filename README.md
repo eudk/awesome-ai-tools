@@ -1281,6 +1281,7 @@ A growing landscape of open-source personal agents, agent frameworks, and multi-
 - **[Mira](https://github.com/vwww-droid/Mira)** — AI-assisted runtime protection analysis platform for third-party Android and iOS apps, enabling agents to use host-app-side shell, Java, Native, and Frida capabilities for environment risk detection and hardening validation.
 - **[invisible-playwright](https://github.com/feder-cr/invisible_playwright)** — Python wrapper for a stealth-patched Firefox 150 binary. Drop-in replacement for vanilla Playwright Firefox, returns a native Playwright Browser. Anti-fingerprinting at the C++ source level (Canvas, WebGL, AudioContext, Fonts, WebRTC, Timezone, DevTools detection). Useful when AI agents need anti-detect web access. MIT.
 - **[agent-qa](https://github.com/vostride/agent-qa)** — Self-improving agentic QA harness with memory for natural-language web and mobile test execution.
+- **[BlenderAPI](https://blenderapi.com/mcp)** - Remote MCP server (`blenderapi.com/mcp`) that lets Claude Code, Codex, Cursor and other MCP clients render .blend files with Blender Cycles on NVIDIA GPUs. Free preflight and quotes, a hard spend cap on every render, and SHA-256 verified PNG or ZIP outputs. Paid, from $5 prepaid credit.
 ---
 ## 🆕 Additional AI and Productivity Tools
 
