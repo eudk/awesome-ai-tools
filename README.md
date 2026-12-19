@@ -1948,6 +1948,8 @@ A selection of platforms offering API integration for various AI applications an
 22. [SkillBoss](https://skillboss.co) - Unified API gateway for 100+ AI models (Claude, GPT, Gemini, DeepSeek) plus image/video generation, payments, and infrastructure services. OpenAI-compatible.
 23. Many others support API integration too
 
+- [SealedIn](https://sealedin.ai) - Privacy-focused AI router with no account or registration, uncensored models and abliterated routes, an OpenAI-compatible API and free MCP model discovery.
+
 ---
 
 ## AI-Powered Compilers and Code Assistants
