@@ -2101,6 +2101,8 @@ This section covers some of the most advanced software platforms for working wit
 - **[Cerebras-GPT](https://www.cerebras.net/)** - Cerebras Systems provides open-source GPT models optimized for their AI-specific hardware. While designed for large-scale deployment, Cerebras-GPT models can also be run on specific compatible local setups, making it suitable for research or enterprise applications.
 
 
+- **[Seb AI](https://sebaioffical.lovable.app/)** - AI assistant for text, images, web search and coding help.
+
 ## AI Tool Resources & Directories
 
 - **[StackBuilt](https://stackbuilt.co)** - Curated AI tool stacks and honest reviews for solopreneurs. No sponsored content, just tools that work.
