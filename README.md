@@ -2037,6 +2037,8 @@ A selection of platforms offering API integration for various AI applications an
 - **Friend Mini AI Assistant by Friend.com** - A compact AI companion designed to sit on your desk or be used on the go. This device focuses on delivering real-time conversational AI, providing reminders, managing schedules, and acting as a "virtual friend."
   - **Key Features**: Compact design, voice-activated interactions, friendly conversational AI, and integration with smart home devices. Pricing and availability vary.
 
+- **[PTALK AI Voice Hardware](https://en.ptalkai.com/)** - AI voice hardware OEM/ODM platform and consumer smart devices across nine languages, including the Wi-Fi [PTALKALLRUN AI Photo Frame](https://en.ptalkai.com/products/ptalkallrun-ai-photo-frame) and the [Yibobo 4G AI Pocket Translator](https://en.ptalkai.com/products/yibobo-4g-ai-translator) for real-time multilingual conversation.
+
 - **Jetson Orin Nano Developer Kit** - NVIDIA’s latest addition to the Jetson lineup, designed for AI and robotics projects that need more power than the Jetson Nano but remain in a small, compact form factor.
   - **Key Features**: Supports AI model deployment, 8-core ARM CPU, 1024-core GPU, 32 TOPS AI performance, and compatible with popular machine learning frameworks. Priced around $199.
 
