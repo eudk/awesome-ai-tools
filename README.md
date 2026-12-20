@@ -1337,6 +1337,7 @@ A growing landscape of open-source personal agents, agent frameworks, and multi-
 
 
 
+[TaoTalk AI](https://taoapex.com/en/products/talk/) - AI companion chat app for iOS with long-term conversation memory.
 ---
 
 # 💾 GPU Rental Services for Large Language Models
