@@ -1984,7 +1984,7 @@ A selection of platforms offering API integration for various AI applications an
 - [OpenRabbit](https://github.com/aryanbrite/openrabbit) - Free, open-source, self-hosted AI GitHub PR reviewer that runs entirely in GitHub Actions.
 - [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) - Local Rust CLI that compresses prompts/context, estimates tokens, summarizes long chats, and tracks usage budgets so Claude limits last longer. Zero dependencies, no network, MIT.
 
-  ---
+---
 
 ## LLM Ops
 
