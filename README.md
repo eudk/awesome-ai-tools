@@ -961,6 +961,7 @@ The **[GitHub Student Developer Pack](https://education.github.com/pack)** is th
 - **[DataCamp](https://www.datacamp.com/)**: Free 3-month individual subscription to learn data science and AI skills.
 - **[Deepnote](https://deepnote.com/)**: A collaborative data science notebook with a free Student plan that includes more powerful hardware than the standard free tier.
 - **[MongoDB](https://www.mongodb.com/)**: $50 in Atlas Credits, plus a free "Never-ending" tier for database hosting.
+- **[LearnX](https://learnx.pro)**: AI exam prep and quiz generator that turns PDFs, lecture slides, and class notes into exam-style practice quizzes with spaced repetition and a personalized study plan (free to start).
 - _...and dozens of other offers for domains, design, and developer tools._
 
 ---
