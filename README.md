@@ -1282,6 +1282,7 @@ A growing landscape of open-source personal agents, agent frameworks, and multi-
 - **[invisible-playwright](https://github.com/feder-cr/invisible_playwright)** — Python wrapper for a stealth-patched Firefox 150 binary. Drop-in replacement for vanilla Playwright Firefox, returns a native Playwright Browser. Anti-fingerprinting at the C++ source level (Canvas, WebGL, AudioContext, Fonts, WebRTC, Timezone, DevTools detection). Useful when AI agents need anti-detect web access. MIT.
 - **[agent-qa](https://github.com/vostride/agent-qa)** — Self-improving agentic QA harness with memory for natural-language web and mobile test execution.
 ---
+- **[NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)** — Lets agents measure an existing AI response or a configured generation and retrieve signed evidence when issued. Local stdio or self-hosted HTTP; NeoMundi API key required.
 ## 🆕 Additional AI and Productivity Tools
 
 [🔝 Back to Top](#top)
