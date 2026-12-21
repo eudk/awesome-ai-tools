@@ -1681,6 +1681,7 @@ This list includes a range of tools for AI-powered video generation, offering ca
 - [Hour One](https://www.hourone.ai) - AI characters for video generation.
 - [InVideo](https://invideo.io) - Online video creator with AI.
 - [Rosebud AI](https://rosebud.ai) - Vibe coding platform for creating 3D games and interactive web apps with AI.
+- [Seele AI](https://www.seeles.ai/) - Build a playable web game from a description and adjust its controls and levels through chat.
 - [AI Video Maker](https://www.animaker.com/ai-video-maker) - Animaker’s AI video maker.
 - [Vimeo Create](https://vimeo.com/create) - AI-driven video creation.
 - [Murf](https://murf.ai) - AI Voiceover & text to speech for videos.
