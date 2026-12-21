@@ -1553,6 +1553,8 @@ The following are online platforms where you can rent GPU resources, ideal for r
 
 ---
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A source-grounded tutor skill with table-driven permissions and scripted behavior checks; own-material generation requires API keys.
 # Image Generation Tools
 
 [🔝 Back to Top](#top)
