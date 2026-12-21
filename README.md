@@ -1773,6 +1773,7 @@ Discover the power of AI in music with these tools designed for generating, comp
 - [Landr](https://www.landr.com) - AI mastering and music services.
 - [Riffusion](https://riffusion.com) - AI for music riff generation.
 - [AI Music](https://aimusic.co.uk) - Adaptive music technology.
+- [Music AI Analyzer](https://musicaianalyzer.com) - Free browser BPM & musical key detector plus AI audio-to-prompt breakdown for ACE Music v1 Flash, Suno, Udio, and other open-source AI music models.
 - [Soundful](https://www.soundful.com) - AI music generation platform.
 - [Dadabots](https://dadabots.com) - AI-generated music streams.
 - [AI Mastering](https://aimastering.com) - Automated audio mastering.
