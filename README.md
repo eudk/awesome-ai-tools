@@ -2010,6 +2010,7 @@ A selection of platforms offering API integration for various AI applications an
 - [ai-evaluation](https://github.com/future-agi/ai-evaluation) - Open-source LLM evaluation framework with 50+ metrics, LLM-as-Judge, guardrail scanners (jailbreak, PII, injection), and AutoEval pipelines with CI/CD support.
 - [Future AGI](https://github.com/future-agi/future-agi) - Open-source self-hostable end-to-end LLMOps platform unifying tracing, evals, simulations, datasets, gateway, and guardrails.
 ---
+- [BullModel](https://www.bullmodel.com) - Unified OpenAI, Anthropic, and Gemini-compatible AI API gateway aggregating 230+ LLMs with published per-model token pricing and an open-source MIT MCP server.
 
 ## 🛠️ GITHUB REPOS
 
