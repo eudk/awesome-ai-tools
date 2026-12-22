@@ -1637,6 +1637,8 @@ This list highlights a selection of image generation tools, featuring advanced A
 
 # Video Generation Tools
 
+- **[MakeAIVideo](https://makeaivideo.ai)** — AI video generator for creating short-form videos, faceless reels, product explainers, and automated social clips with AI voiceovers and captions.
+
 [🔝 Back to Top](#top)
 
 This list includes a range of tools for AI-powered video generation, offering capabilities from video editing to creating entirely new video content with AI.
