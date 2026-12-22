@@ -1632,6 +1632,7 @@ This list highlights a selection of image generation tools, featuring advanced A
 [🔝 Back to Top](#top)
 
 - [Comicory](https://www.comicory.com) - AI comic generator that produces multi-panel stories with character consistency across frames.
+- [Quarry](https://thestoryshack.com/writer/ai-assisted-writing/) - Connect an external AI assistant to check a new scene against character notes from earlier chapters.
 
 ---
 
