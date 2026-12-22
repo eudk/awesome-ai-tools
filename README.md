@@ -1283,6 +1283,7 @@ A growing landscape of open-source personal agents, agent frameworks, and multi-
 - **[agent-qa](https://github.com/vostride/agent-qa)** — Self-improving agentic QA harness with memory for natural-language web and mobile test execution.
 ---
 ## 🆕 Additional AI and Productivity Tools
+- [Image to Excel](https://imagetoexcel.io/) - Browser-based AI OCR tool for converting screenshots, financial tables, and multi-page scanned PDFs into clean `.xlsx` and `.csv` spreadsheets.
 
 [🔝 Back to Top](#top)
 
