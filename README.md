@@ -1368,6 +1368,9 @@ The following are online platforms where you can rent GPU resources, ideal for r
 # 🌐 List of Google Chrome Extensions
 
 [🔝 Back to Top](#top)
+- **[Cue by Sophon](https://heycue.io/)** - Signed macOS & Windows desktop voice workspace with on-device Gemma 4 text polishing, global push-to-talk dictation, and multi-app meeting transcription (by Sophon LLC; unrelated to Manus).
+- **[Cue Office](https://cueoffice.ai/)** - Desktop Docs, Sheets, Slides, and PDF workspace for macOS and Windows with free document viewing and Premium editing, export, AI, and PDF utilities.
+- **[PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai)** - Mobile PDF reader (iOS & Android, 27 languages) that converts long PDFs into audio podcasts, structured study notes, and visual mind maps.
 
 ## AI-Focused Extensions
 
