@@ -1685,6 +1685,7 @@ This list includes a range of tools for AI-powered video generation, offering ca
 - [Vimeo Create](https://vimeo.com/create) - AI-driven video creation.
 - [Murf](https://murf.ai) - AI Voiceover & text to speech for videos.
 - [FlexClip](https://www.flexclip.com) - Easy-to-use AI video maker.
+- [Tagshop AI](https://tagshop.ai/ai-mcp) - AI UGC video ads and avatar videos, also usable from Claude or ChatGPT via MCP.
 - [Wisecut](https://www.wisecutvideo.com) - AI video editing with auto subtitles.
 - [Neural Love](https://neural.love) - AI for video restoration and enhancement.
 - [RendrFX](https://www.rendrfx.com) - AI-based online video maker.
