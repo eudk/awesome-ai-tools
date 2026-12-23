@@ -1303,6 +1303,7 @@ A growing landscape of open-source personal agents, agent frameworks, and multi-
 - [Monday.com](https://monday.com/) - Work Operating System
 - [RescueTime](https://www.rescuetime.com/) - Time Management
 - [Kitmul](https://kitmul.com) - 100+ Free AI-Powered Browser Tools (PDF, Image, Video, Text, Developer utilities). Privacy-first, no signup required.
+- [BlueBlox AI Sidebar](https://blueblox.global) - Free no-login Chrome, Edge, and Firefox AI sidebar (1.18 MB, 5+1 MV3 permissions) running Gemini 4 Helium and DeepSeek V4.1 Flash side by side via Alt+S for webpage, 5 MB PDF/Word/Excel, and YouTube [MM:SS] Q&A plus 58-language in-place translation.
 - [Todoist](https://todoist.com/) - Task Management
 - [WritBase](https://github.com/Writbase/writbase) - AI Agent Task Management
 - [Grammarly](https://www.grammarly.com/) - Writing Assistant
