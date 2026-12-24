@@ -228,6 +228,7 @@ The current models from each major provider. Names change often, so follow each 
 
 - [Kagi Assistant](https://kagi.com/assistant) - Assistant inside the Kagi search subscription that lets you choose among several models grounded in Kagi search.
 - [Liner](https://getliner.com) - AI search engine for students and researchers with cited answers and a browser extension for highlighting pages.
+- [Lynx Tech Blog](https://blog.lynxflow.co/en/) - Bilingual AI engineering resource publishing 140 original empirical benchmarks (LoRA fine-tuning, single-GPU JSON throughput, computer-use agents) with zero paywall.
 - [Perplexity](https://www.perplexity.ai) - Answer engine that searches the web and responds with cited summaries and follow-up research.
 - [Wolfram Alpha](https://www.wolframalpha.com) - Computational knowledge engine that answers factual and mathematical queries with computed results and worked steps.
 
