@@ -350,6 +350,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [Keenable](https://keenable.ai) - Web search index built for AI agents, offering search and page fetch through an API, CLI and MCP server.
 - [Perplexity API Platform](https://docs.perplexity.ai) - Perplexity's developer APIs for web-grounded agents, search results and embeddings.
 - [Repustate](https://www.repustate.com) - Multilingual sentiment analysis and text analytics API.
+- [ReplyNodes](https://replynodes.com) - API and remote MCP server for AI agents, covering web search, Markdown extraction, crawling and public brand data.
 - [Sightengine](https://sightengine.com) - Content moderation API that detects nudity, violence, text and AI-generated media in images and video.
 - [Tavily](https://www.tavily.com) - Search, extract and crawl API that supplies real-time web results to AI agents.
 - [Tavus](https://www.tavus.io) - API for building real-time conversational video agents and personalized avatar videos.
