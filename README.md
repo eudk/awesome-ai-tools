@@ -252,6 +252,7 @@ The current models from each major provider. Names change often, so follow each 
 - [ChatPDF](https://www.chatpdf.com) - Lets you ask questions about an uploaded PDF and get answers with page references.
 - [NotebookLM](https://notebooklm.google.com) - Google's research notebook that answers questions from your uploaded sources and creates audio and visual overviews.
 - [SummaryTube](https://summarytube.com) - Web tool that summarizes YouTube videos into short text overviews.
+- [VideoNote](https://vidtonote.com/) - Turns YouTube, Bilibili, TikTok and X videos into timestamped AI notes, transcripts and mind maps.
 
 [Back to contents](#contents) · [Suggest an addition to this category](#contributing)
 
