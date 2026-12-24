@@ -1002,6 +1002,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 ### Sales, marketing & support
 
 - [Autotouch AI](https://www.autotouch.ai) - Sales engagement platform for B2B teams with account research agents, contact enrichment and multichannel outreach sequences.
+- [CXRove](https://www.cxrove.com) - 24/7 AI voice receptionists, website chat widgets, inbound email auto-responders, and hosted Streamable HTTP MCP v2 server with calendar and CRM integrations.
 - [Decagon](https://decagon.ai) - Customer support agents for enterprises across chat, email and voice.
 - [Fin (Intercom)](https://fin.ai) - Customer service agent that resolves support queries across chat, email, messaging and voice.
 - [Firework](https://firework.com) - Video commerce platform offering shoppable short video, livestream shopping and AI sales assistants for retail websites.
