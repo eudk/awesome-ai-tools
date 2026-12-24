@@ -951,6 +951,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 ### Everyday utilities
 
+- [AiBOX](https://aibox.im/) - Installs, verifies, and configures 48 desktop AI applications on Windows and macOS with guided setup.
 - [CustomPod](https://custompod.io) - Creates a personalized daily audio briefing from updates on a user's chosen sites and apps.
 - [Domain Generator](https://freedomaingenerator.com) - Suggests domain names from a description and checks availability and registrar prices.
 - [Kitmul](https://kitmul.com) - Collection of browser-based utilities for PDFs, images, video, text and developer tasks.
