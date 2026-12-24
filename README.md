@@ -511,6 +511,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [Roundtable](https://github.com/askbudi/roundtable) - MCP server that lets one coding assistant delegate tasks to others such as Claude Code, Cursor and Codex. `open source`
 - [Superpowers](https://github.com/obra/superpowers) - Skills library for coding agents that adds structured workflows for planning, test-driven development and debugging. `open source`
 - [Vox Director](https://github.com/Alisa0808/vox-director) - Agent skill that turns a topic into a paper-collage explainer video with script, artwork, motion, voice-over and captions; needs an Atlas Cloud API key. `open source`
+- [Tenderline.uk](https://tenderline.uk/ai-assistant) - Hosted read-only Streamable HTTP MCP server (`https://mcp.tenderline.uk/mcp`, OAuth 2.1) and 4 MIT skills ([vividanalyticsuk/tenderline-ai-integrations](https://github.com/vividanalyticsuk/tenderline-ai-integrations)) for UK public procurement intelligence: search Find a Tender and Contracts Finder notices, profile contracting authorities and winning suppliers, look up CPV codes, and review lot-level competition (Open: 25 req/day; Pro: 3,000 req/day).
 
 ### Agent infrastructure & testing
 
