@@ -978,6 +978,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Spline](https://spline.design) - Browser-based 3D design tool for interactive web scenes, with text- and image-to-3D generation.
 - [ThreeDee AI 3D Generator](https://www.threedee.design/products/ai-3d-generator/) - Generates downloadable 3D models from text prompts or a single image; a companion tool makes printable busts from portrait photos.
 - [Tripo](https://www.tripo3d.ai) - Generates 3D models from text or images, with rigging and retopology tools.
+- [WeFork AI](https://wefork.ai) - Conversational studio that generates, runs, and remixes 2D and 3D HTML5/WebGL browser games from text prompts.
 
 ### Comics & storytelling
 
