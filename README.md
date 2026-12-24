@@ -414,6 +414,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 ### Code review, testing & QA
 
 - [agent-qa](https://github.com/vostride/agent-qa) - QA harness that runs natural-language web and mobile tests with an agent that retains memory between runs.
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Python CLI and pytest plugin that tests tool-using AI agents from recorded traces with deterministic rules. `open source`
 - [CodeRabbit](https://www.coderabbit.ai) - Automated reviewer that comments on pull requests with line-level findings and suggested fixes.
 - [Greptile](https://www.greptile.com) - Pull-request reviewer that indexes the whole codebase to find bugs and explain them in review comments.
 - [OpenRabbit](https://github.com/aryanbrite/openrabbit) - Self-hosted AI reviewer for GitHub pull requests that runs inside GitHub Actions. `open source` `self-hosted`
