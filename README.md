@@ -245,6 +245,7 @@ The current models from each major provider. Names change often, so follow each 
 - [SciSpace](https://scispace.com) - Research workspace for searching papers, chatting with PDFs and extracting data for literature reviews.
 - [Scite](https://scite.ai) - Shows how papers have been cited, classifying citations as supporting, contrasting or mentioning.
 - [Semantic Scholar](https://www.semanticscholar.org) - Academic search engine from the Allen Institute for AI with paper summaries and citation context.
+- [THE EYE](https://app.anagumai.com) - Source-verified research workspace with page-level PDF citation receipts, evidence matrices, and prompt-built workspace apps for researchers.
 
 ### Summarizers & reading
 
