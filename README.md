@@ -1160,6 +1160,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Khanmigo](https://www.khanmigo.ai) - Khan Academy's tutor and teaching assistant that guides students through problems instead of giving answers.
 - [LearnClash](https://learnclash.com) - Quiz game with one-on-one duels on any topic, player rankings and spaced repetition.
 - [Learnly AI](https://learnlyai.co.uk) - Study assistant for students offering note-taking, essay help and presentation generation.
+- [Memo Card](https://memocard.com) - Browser-based lecture notes and live bilingual translation workspace for university students with slide linking, mind maps, quizzes and Anki/Quizlet flashcard export.
 - [Slate](https://slateup.ai) - Generates a course on a chosen topic and simulates AI classmates that ask questions and quiz the learner.
 - [StudyArena](https://studyarena.com) - Lets students compare three unlabeled AI answers to a question, vote, and then see which models wrote them.
 
