@@ -871,6 +871,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 ### Marketing & social content
 
+- [BulkPublish](https://www.bulkpublish.com) - Social media publishing platform with an API and MCP server for scheduling and publishing posts across multiple networks.
 - [Copy.ai](https://www.copy.ai) - Go-to-market workflow platform for sales and marketing content, now part of Fullcast.
 - [Describely (by Copysmith)](https://describely.ai) - Generates and enriches e-commerce product descriptions, titles and metadata in bulk; successor to the Copysmith copywriting tool.
 - [Jasper](https://www.jasper.ai) - Marketing-focused AI platform for generating and managing on-brand copy and campaign content.
