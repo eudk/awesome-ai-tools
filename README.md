@@ -951,6 +951,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 ### Everyday utilities
 
+- [BlueBlox AI Sidebar](https://blueblox.global) - Free no-login Chrome, Edge, and Firefox AI sidebar (1.18 MB, 5+1 MV3 permissions) running Gemini 4 Helium and DeepSeek V4.1 Flash side by side via Alt+S for webpage, 5 MB PDF/Word/Excel, and YouTube [MM:SS] Q&A plus 58-language in-place translation.
 - [CustomPod](https://custompod.io) - Creates a personalized daily audio briefing from updates on a user's chosen sites and apps.
 - [Domain Generator](https://freedomaingenerator.com) - Suggests domain names from a description and checks availability and registrar prices.
 - [Kitmul](https://kitmul.com) - Collection of browser-based utilities for PDFs, images, video, text and developer tasks.
