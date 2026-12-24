@@ -891,6 +891,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 - [AgentReady](https://agentready.site) - Scores a website's readiness for AI agents and crawlers, checking llms.txt, schema markup, bot access and related signals.
 - [AI Visibility Monitor](https://github.com/WorkSmartAI-alt/ai-visibility-monitor) - Python toolkit that checks whether ChatGPT, Claude and Perplexity cite a given site, run locally with your own API keys. `open source` `self-hosted`
+- [Am I the Answer](https://amitheanswer.com) - Audits how ChatGPT, Perplexity, Google AI Overviews and Claude answer customer questions about a local business.
 - [AuditZap](https://auditzap.io) - Audits a website for SEO, performance and site-health issues and generates code-level fix instructions.
 - [GEOScore](https://geoscoreai.com) - Scans a website with technical checks for how well it can be read and cited by AI search engines.
 - [Keyword Surfer](https://chromewebstore.google.com/detail/keyword-surfer/bafijghppfhdpldihckdcadbcobikaca) - Chrome extension from Surfer that shows search volume, related keywords and on-page data in Google results.
