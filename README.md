@@ -12,6 +12,7 @@ Well-known products that have shut down or been absorbed are recorded in the [AI
 
 **Jump to:** [Start here](#start-here) · [Models by provider](#models-by-provider) · [Contents](#contents) · [Benchmarks](#benchmarks--leaderboards) · [Recently added](#recently-added) · [Add a tool](#contributing) · [AI Graveyard](AI_GRAVEYARD.md)
 
+- [RAQIM](https://raqim.pro) - Hosted remote MCP server that stores persistent project memory, structured briefs, and brand rules across ChatGPT, Claude, Gemini, and Cursor.
 ## Start here
 
 New to the field? These are widely used starting points in each area. They are named in alphabetical order, not ranked, and each is described in its category.
