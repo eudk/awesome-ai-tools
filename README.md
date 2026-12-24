@@ -755,6 +755,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [OpusClip](https://www.opus.pro) - Cuts long videos into captioned short clips for social platforms.
 - [Orkas VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first CLI and MCP toolkit that lets coding agents compose, edit and generate videos from plan.json timelines. `open source` `self-hosted`
 - [Pictory](https://pictory.ai) - Turns scripts, articles and long recordings into short captioned videos using stock footage and AI voiceover.
+- [Pireel](https://pireel.com) - Local-first desktop video editing agent for Mac and Windows that connects Claude Code, Codex or Gemini to multi-track timelines.
 - [Promo.com](https://promo.com) - Online maker for marketing and social video ads using templates, stock footage and AI-assisted creation.
 - [RendrFX](https://www.rendrfx.com) - Template-based online video maker for small businesses.
 - [Repurpose.io](https://repurpose.io) - Automatically reformats and republishes videos, livestreams and podcasts across social platforms.
