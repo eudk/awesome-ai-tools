@@ -445,6 +445,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 
 ### Agent frameworks
 
+- [Alook](https://alook.ai) - Open-source team and community chat workspace where humans collaborate with local AI coding agents in shared rooms. `open source`
 - [Agent Development Kit (ADK)](https://google.github.io/adk-docs/) - Google's open-source framework for building, evaluating and deploying agents in Python, Java, Go and TypeScript. `open source`
 - [Agent Zero](https://github.com/agent0ai/agent-zero) - Open-source agent framework that runs in a Docker container with a Linux environment, memory, tools and multi-agent cooperation. `open source` `self-hosted`
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft's earlier multi-agent conversation framework, now in maintenance mode with Microsoft Agent Framework as its successor. `open source`
