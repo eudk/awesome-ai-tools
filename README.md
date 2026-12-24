@@ -464,6 +464,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [AgenticSeek](https://github.com/Fosowl/agenticSeek) - Local agent that browses the web, writes and runs code, and plans tasks using models on your own hardware. `open source` `self-hosted`
 - [ai-manus](https://github.com/Simpleyyt/ai-manus) - Self-hostable general-purpose agent that runs terminal, browser, file and search tools inside Docker sandboxes. `open source` `self-hosted`
 - [Claude Cowork](https://claude.com/product/cowork) - Anthropic's desktop agent that works across local files, connected apps and the browser to complete multi-step tasks.
+- [EasyTrack Mind](https://suyouwanggang.github.io/) - Local AI agent workbench that runs as a single native executable with tools, skills, MCP and A2A on your own machine. `self-hosted`
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Self-hosted agent from Nous Research with persistent memory, reusable learned skills and gateways for messaging platforms. `open source` `self-hosted`
 - [Incredible](https://www.incredible.one) - Desktop agent for Mac and Windows that works across the browser, local files and connected apps, pausing for approval before sensitive actions.
 - [Kortix](https://github.com/kortix-ai/suna) - Open-source platform for running AI agents with skills, memory and connectors, each session in an isolated Linux environment; self-hosted or managed. `open source` `self-hosted`
