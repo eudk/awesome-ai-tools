@@ -509,6 +509,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [Product Manager Skills](https://github.com/Digidai/product-manager-skills) - Community skill pack with product-management workflows for AI agents. `open source`
 - [prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) - MCP server that routes image generation requests from coding agents to multiple image models.
 - [Roundtable](https://github.com/askbudi/roundtable) - MCP server that lets one coding assistant delegate tasks to others such as Claude Code, Cursor and Codex. `open source`
+- [SmartBaZi MCP](https://github.com/mazycc/smartbazi-mcp) - MCP server that computes astronomical Chinese BaZi Four Pillars, True Solar Time, Ten Gods, and compatibility locally for AI assistants. `open source`
 - [Superpowers](https://github.com/obra/superpowers) - Skills library for coding agents that adds structured workflows for planning, test-driven development and debugging. `open source`
 - [Vox Director](https://github.com/Alisa0808/vox-director) - Agent skill that turns a topic into a paper-collage explainer video with script, artwork, motion, voice-over and captions; needs an Atlas Cloud API key. `open source`
 
