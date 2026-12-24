@@ -769,6 +769,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 - [AVCLabs Video Enhancer AI](https://www.avclabs.com/video-enhancer-ai) - Desktop software that upscales, denoises and restores low-resolution video footage.
 - [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) - Open-source tool for real-time face swapping on a webcam feed or video using a single reference image. `open source` `self-hosted`
+- [LiveGen](https://livegen.ai) - Browser-based real-time AI video studio for live face swap, outfit swap, style morph, and viewer-triggered live stream transformations.
 - [TubePrompter](https://tubeprompter.com) - Converts existing online videos into text prompts for video and image generators.
 
 [Back to contents](#contents) · [Suggest an addition to this category](#contributing)
