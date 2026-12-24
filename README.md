@@ -1005,6 +1005,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Decagon](https://decagon.ai) - Customer support agents for enterprises across chat, email and voice.
 - [Fin (Intercom)](https://fin.ai) - Customer service agent that resolves support queries across chat, email, messaging and voice.
 - [Firework](https://firework.com) - Video commerce platform offering shoppable short video, livestream shopping and AI sales assistants for retail websites.
+- [Grades.com](https://www.grades.com) - Review management platform that drafts replies to customer reviews and tracks what AI assistants say about a business.
 - [Lervos](https://lervos.com) - Drafts client proposals for freelancers from project details.
 - [Overloop CLI](https://github.com/sortlist/overloop-cli) - Command-line client for the Overloop outbound sales platform, for sourcing contacts and running email and LinkedIn campaigns.
 - [Regie.ai](https://www.regie.ai) - Sales engagement platform that uses AI agents to find prospects, write outreach and coordinate tasks with human sellers.
