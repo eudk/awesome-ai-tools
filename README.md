@@ -884,6 +884,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [DeepL](https://www.deepl.com) - Machine translation service for text and documents, with a writing assistant and a developer API.
 - [DeepTranslate](https://deeptranslate.ai) - Browser extension for bilingual web page translation, with tools for translating documents and video subtitles.
 - [LocalePack](https://localepack.app) - Translates locale files for browser extensions, Next.js, i18next and vue-i18n while preserving placeholders and structure.
+- [Mangic](https://mangic.app) - AI manga and manhwa translator for iPhone and iPad that renders English translations directly inside speech bubbles.
 - [NitroTranslate](https://nitrotranslate.com) - Human translation service with an API that AI agents can order from and pay through the Machine Payments Protocol.
 - [Reverso](https://www.reverso.net) - Translation tool that shows words and phrases in context, with a browser extension and language-learning features.
 
