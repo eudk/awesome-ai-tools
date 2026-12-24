@@ -725,6 +725,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [PixVerse](https://pixverse.ai) - Video generation app and model family for text- and image-to-video clips, with web, mobile and API access.
 - [Runway](https://runwayml.com) - Generative video platform with text- and image-to-video models and editing tools for filmmakers and creators.
 - [Seedance](https://seed.bytedance.com/en/models) - ByteDance's model line for generating video from text prompts and reference images.
+- [Seeli.ai](https://seeli.ai/) - AI video agent and multi-model studio with 0-credit script and storyboard planning, character face and voice lock, single-shot fixes, and pay-as-you-go Seedance 2.6, 2.6 Flash, and HappyWan rendering.
 - [ShortsKit.ai](https://shortskit.ai) - Generates short-form vertical videos for social platforms.
 - [VideoGen](https://videogen.io) - Turns prompts, scripts and articles into edited videos with voiceover, subtitles and b-roll.
 - [Vidu](https://www.vidu.com) - ShengShu's video generator for text-, image- and reference-to-video clips with native audio, with an API.
