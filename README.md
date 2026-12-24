@@ -759,6 +759,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [RendrFX](https://www.rendrfx.com) - Template-based online video maker for small businesses.
 - [Repurpose.io](https://repurpose.io) - Automatically reformats and republishes videos, livestreams and podcasts across social platforms.
 - [Riverside](https://riverside.com) - Remote recording studio for podcasts and video with transcription, text-based editing and automatic clip creation.
+- [Sekans](https://sekansmedia.com) - Windows video editor that cuts silences from long recordings, lists every cut for review, and suggests highlights and chapters.
 - [VEED](https://www.veed.io) - Online video editor with automatic subtitles, translation, avatars and screen recording.
 - [Videobolt](https://www.videobolt.net) - Template-based online maker for intros, music visualizers and promo videos.
 - [Vimeo Create](https://vimeo.com/create) - Vimeo's template-based video maker for social and marketing clips.
