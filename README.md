@@ -1420,6 +1420,7 @@ These tools are for software you own or are authorized to analyze. Install them 
 ### Lists & references
 
 - [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) - Curated list of bootstrapped, pre-seed and angel-funded AI products built by independent founders.
+- [Awesome Paid Human Feedback](https://github.com/hitxueliang/awesome-paid-human-feedback) - Curated, MIT-licensed directory of 20 verified $0-fee B2B research, UX usability and AI feedback platforms for non-coders, with open JSON/CSV datasets and CLI. `open source`
 
 ### Prompt libraries
 
