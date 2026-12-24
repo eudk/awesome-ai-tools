@@ -790,6 +790,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Dadabots](https://dadabots.com) - Research duo that trains neural networks on raw audio and runs nonstop generative music livestreams.
 - [Ecrett Music](https://ecrettmusic.com) - Generates royalty-free background music for videos by choosing scene, mood and genre.
 - [Endel](https://endel.io) - Generates personalized soundscapes for focus, relaxation and sleep that adapt to time of day and activity.
+- [Free AI Music Maker](https://freeaimusicmaker.com) - Turns typed lyrics and a style description into songs with vocals or instrumentals, generated in the browser on the user's own computer.
 - [Google Flow Music](https://flowmusic.app) - Google Labs music creation tool, formerly Riffusion and ProducerAI, that generates and edits songs through a chat-style interface.
 - [Google Magenta](https://magenta.tensorflow.org) - Google research project releasing open-source music and audio models, tools and plugins, including Magenta RealTime. `open source`
 - [HookGenius](https://hookgenius.app) - Generates lyrics, song structures and style prompts intended for use with Suno.
