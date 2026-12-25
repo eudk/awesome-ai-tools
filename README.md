@@ -706,6 +706,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 
 Most of these models can also be used through an API on hosts such as fal and Replicate, listed under [Inference platforms & model hubs](#inference-platforms--model-hubs). To compare them, see the video leaderboards under [Benchmarks & leaderboards](#benchmarks--leaderboards).
 
+- [aivd.ai](https://aivd.ai/) - Multi-model pay-per-clip AI video and image studio aggregating Seedance 2.6, Veo 3.1, Kling 4.5, and Wan (no monthly subscription required), with a free no-signup video cost calculator and live per-second pricing benchmark.
 - [Animaker](https://www.animaker.com/ai-video-maker) - Browser-based animation and video maker with AI generation of scripts, voiceovers and animated scenes.
 - [Artlist AI](https://artlist.io/ai) - Generates images, video, music and voiceovers in one workspace, with a studio for keeping characters and scenes consistent across shots.
 - [Dreamina](https://dreamina.capcut.com) - ByteDance's creative app for generating video and images with its Seedance and Seedream models.
