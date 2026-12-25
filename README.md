@@ -1387,6 +1387,7 @@ These tools are for software you own or are authorized to analyze. Install them 
 ### Lifestyle & personal
 
 - [Aurcue](https://www.aurcue.com) - Style assistant that suggests colors, outfits, hairstyles and glasses from a single photo.
+- [ChatFate](https://chatfate.life) - Multilingual AI life-timing and relationship reading tool combining True Solar Time BaZi, Zi Wei Dou Shu, and Destiny Matrix charts with past-event verification before forward guidance.
 - [Misread](https://misread.io) - Scans messages and emails for manipulation tactics such as gaslighting and flags the patterns it finds.
 - [Songs Like X](https://songslikex.com) - Builds playlists of similar tracks from a song you choose and saves them to Spotify.
 
