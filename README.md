@@ -1276,6 +1276,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - Open-source toolkit for adding programmable input, output and dialogue guardrails to LLM-based applications. `open source`
 - [OWASP GenAI Security Project](https://genai.owasp.org) - Community project publishing the OWASP Top 10 for LLM Applications, a Top 10 for agentic applications and related guidance.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Open-source framework from Microsoft's AI Red Team for automating security and safety testing of generative AI systems. `open source`
+- [RedactMint](https://redactmint.pages.dev) - Client-side browser tool that redacts API keys, tokens, and PII from LLM prompts, logs, JSON, and CSVs locally with reversible placeholder restoration.
 
 ### Reverse engineering
 
