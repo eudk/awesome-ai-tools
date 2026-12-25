@@ -208,6 +208,7 @@ The current models from each major provider. Names change often, so follow each 
 - [Character.AI](https://character.ai) - Platform for chatting with user-created AI characters and role-play personas.
 - [DoaCam](https://doacam.com) - Browser-based AI companion with a 3D avatar that uses the camera and voice for real-time conversation and remembers past chats.
 - [Replika](https://replika.com) - Companion chatbot app that keeps a persistent persona and memory of past conversations.
+- [Reveries](https://github.com/Eldridge-Frost/reveries) - Local-first AI companion container housing Veronica, with persistent memory the user keeps on their own device. `self-hosted`
 
 ### Chatbot builders
 
