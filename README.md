@@ -223,6 +223,7 @@ The current models from each major provider. Names change often, so follow each 
 <img src="assets/icons/search-research.svg" width="28" height="28" align="absmiddle" alt=""> *Answer engines and tools for finding, reading and citing sources.*
 
 **In this section:** [Answer engines](#answer-engines) · [Papers & literature](#papers--literature) · [Summarizers & reading](#summarizers--reading)
+- [iMario](https://imario.ai) - Human-simulation infrastructure for market and user research: calibrated synthetic audiences (5.5B people across 61 markets or your own customer data, 94-96% human parity on an open GitHub benchmark), also usable from Claude, Codex, and ChatGPT via MCP.
 
 ### Answer engines
 
