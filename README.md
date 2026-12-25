@@ -1295,6 +1295,7 @@ These tools are for software you own or are authorized to analyze. Install them 
 - [Originality.ai](https://originality.ai) - AI-text detection, plagiarism and fact-checking tool aimed at publishers and content teams.
 - [Pangram](https://www.pangram.com) - AI-text detector for educators, publishers and trust-and-safety teams.
 - [SynthID Detector](https://deepmind.google/models/synthid/) - Google's watermarking system and portal for checking whether media carries a SynthID watermark.
+- [ZeroTell](https://zerotell.com) - Sentence-level AI content detector, writing humanizer, plagiarism checker, and citation assistant for students, educators, and editors.
 
 [Back to contents](#contents) · [Suggest an addition to this category](#contributing)
 
