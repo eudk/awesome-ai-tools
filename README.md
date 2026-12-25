@@ -314,6 +314,7 @@ The current models from each major provider. Names change often, so follow each 
 - [OmniRoute](https://github.com/diegosouzapw/OmniRoute) - Self-hostable AI gateway with cascading fallback and load balancing across OpenAI, Anthropic, Google and local model providers.
 - [OpenRouter](https://openrouter.ai) - Unified API and marketplace for calling hundreds of models from many providers with one key and automatic routing.
 - [Portkey](https://portkey.ai) - AI gateway and control plane for routing, guardrails, caching and observability across model providers.
+- [QuickRouter](https://quickrouter.ai) - Routes model requests through OpenAI-compatible and Anthropic APIs with billing groups and workflow integrations.
 - [SkillBoss](https://skillboss.co) - OpenAI-compatible gateway that routes requests to models from multiple providers through one API.
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) - Hosted gateway giving one endpoint for many model providers, with routing, fallbacks and usage observability.
 
