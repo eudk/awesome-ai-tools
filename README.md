@@ -762,6 +762,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [VEED](https://www.veed.io) - Online video editor with automatic subtitles, translation, avatars and screen recording.
 - [Videobolt](https://www.videobolt.net) - Template-based online maker for intros, music visualizers and promo videos.
 - [Vimeo Create](https://vimeo.com/create) - Vimeo's template-based video maker for social and marketing clips.
+- [ViralMint](https://viralmint.net) - Cuts long recordings into captioned vertical clips on the desktop and assembles narrated short videos from a script or song.
 - [Wave.video](https://wave.video) - Video marketing platform combining an online editor, live streaming, hosting and AI text-to-video tools.
 - [Wisecut](https://www.wisecutvideo.com) - Automatically cuts silences, adds subtitles and balances background music in talking-head videos.
 
