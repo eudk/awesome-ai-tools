@@ -537,6 +537,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 
 ### Browser & web agents
 
+- [Ace in the Hole](https://aceinthehole.dpdns.org) - Lets an AI agent drive your own desktop Chrome to navigate, click, and fill forms via a private HTTPS mailbox.
 - [Browser Use](https://github.com/browser-use/browser-use) - Open-source Python library that lets LLM agents control a web browser to navigate pages and complete tasks. `open source`
 - [Browserbase (Stagehand)](https://www.browserbase.com) - Hosted headless-browser infrastructure for agents, plus Stagehand, an open-source framework for scripted and agentic browser automation.
 - [Comet](https://www.perplexity.ai/comet) - Perplexity's web browser with a built-in assistant that can summarize pages and carry out tasks across tabs.
