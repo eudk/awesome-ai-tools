@@ -288,6 +288,7 @@ The current models from each major provider. Names change often, so follow each 
 - [Tencent Hy (Hunyuan)](https://hunyuan.tencent.com) - Tencent's family of language, 3D, video and translation models, with open-weight releases.
 - [Xiaomi MiMo](https://mimo.xiaomi.com) - Xiaomi's family of language, multimodal and speech models with an API platform and open-weight releases.
 - [Z.ai](https://z.ai) - International assistant and developer platform for Zhipu's GLM language, vision and coding models.
+- [Sculta Studio](https://sculta.org/) - Browser pure-Rust WebAssembly 3D CAD workbench, local STL/STEP exporter, and remote Streamable HTTP MCP server (`https://sculta.org/mcp`).
 
 ### Inference platforms & model hubs
 
