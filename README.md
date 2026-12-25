@@ -895,6 +895,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [GEOScore](https://geoscoreai.com) - Scans a website with technical checks for how well it can be read and cited by AI search engines.
 - [Keyword Surfer](https://chromewebstore.google.com/detail/keyword-surfer/bafijghppfhdpldihckdcadbcobikaca) - Chrome extension from Surfer that shows search volume, related keywords and on-page data in Google results.
 - [LLM Optimizer](https://llmopt.metavert.io) - Measures how ChatGPT, Claude, Gemini and Perplexity cite and recommend a brand, with scores and optimization suggestions.
+- [MaxGrowth](https://maxgrowth.ai/en/) - Tests brand visibility across English and Chinese AI search engines, audits AI crawler robots.txt rules, and runs community-led GEO.
 - [Parse](https://parse.gl) - Tracks how a brand, its competitors and cited sources appear in ChatGPT and Google AI Overviews answers.
 - [PromptEden](https://www.prompteden.com) - Monitors how AI assistants such as ChatGPT, Claude, Gemini and Perplexity describe a brand and which competitors they recommend.
 - [RankingRider](https://www.rankingrider.com) - Bulk-optimizes Shopify product titles, descriptions and metadata for search using CSV import and export.
