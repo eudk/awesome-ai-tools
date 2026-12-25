@@ -918,6 +918,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Granola](https://www.granola.ai) - Notepad that captures meeting audio on your device, without a bot joining, and expands your notes.
 - [Krisp](https://krisp.ai) - Removes background noise on calls and adds meeting transcription and notes without a bot.
 - [Otter.ai](https://otter.ai) - Meeting assistant that records, transcribes and summarizes conversations in real time.
+- [Tingo](https://tancheng33.github.io/tingo/) - Transcribes meetings locally on Mac and Windows, separates speakers and links action items to the recording. `open source`
 - [tl;dv](https://tldv.io) - Records and transcribes meetings in many languages and produces summaries for sales and product teams.
 
 ### Presentations & documents
