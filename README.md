@@ -721,6 +721,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Luma Dream Machine](https://lumalabs.ai/dream-machine) - Luma AI's app for generating and modifying video and images with its Ray model family.
 - [Magic Hour](https://magichour.ai) - Browser-based platform for text-to-video, image-to-video, lip sync, face swap and video editing.
 - [MaxVideoAI](https://maxvideoai.com) - Hub for generating video through several third-party video models from one interface.
+- [MemeTape](https://memetape.com) - Multi-person AI video template studio that turns 1 to 5 photos into 9:16 dance and meme clips.
 - [Pika](https://pika.art) - Video generation platform for creating and editing short clips and effects from text, images and existing video.
 - [PixVerse](https://pixverse.ai) - Video generation app and model family for text- and image-to-video clips, with web, mobile and API access.
 - [Runway](https://runwayml.com) - Generative video platform with text- and image-to-video models and editing tools for filmmakers and creators.
