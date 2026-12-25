@@ -621,6 +621,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [Recraft](https://www.recraft.ai) - Design-oriented image generator that produces raster and editable vector (SVG) graphics with consistent styles.
 - [Seedream](https://seed.bytedance.com/en/seedream5_5) - ByteDance's model line for generating and editing images from text prompts.
 - [Stable Diffusion (Stability AI)](https://stability.ai) - Open-weight text-to-image model family from Stability AI that can run locally or through hosted services.
+- [Veida AI](https://veida.ai/) - Unlimited free AI image generator and 14-model photo editor with [GPT Image 2.6](https://veida.ai/image/gpt-image-2-6), Nano Banana 3, Seedream 5.5, hosted MCP and REST API.
 - [WOMBO Dream](https://www.wombo.art) - Mobile and web app that turns text prompts into artwork in selectable styles.
 
 ### Photo editing & enhancement
