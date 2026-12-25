@@ -1157,6 +1157,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 ### Study & tutoring tools
 
 - [Duolingo Max](https://www.duolingo.com) - Duolingo subscription tier adding conversation practice and answer explanations powered by language models.
+- [JLPT Read](https://jlptread.com) - Ad-free Japanese graded reading (JLPT N5–N1) with audio narration, toggleable furigana, 24 illustrated vocab topics, and free no-login study tools.
 - [Khanmigo](https://www.khanmigo.ai) - Khan Academy's tutor and teaching assistant that guides students through problems instead of giving answers.
 - [LearnClash](https://learnclash.com) - Quiz game with one-on-one duels on any topic, player rankings and spaced repetition.
 - [Learnly AI](https://learnlyai.co.uk) - Study assistant for students offering note-taking, essay help and presentation generation.
