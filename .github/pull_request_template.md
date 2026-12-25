@@ -1,51 +1,41 @@
-Please complete the sections below.
+<!-- Please read CONTRIBUTING.md first. One product per pull request. Incomplete templates are closed. -->
 
-Incomplete, duplicate, or incorrectly formatted submissions may be closed.
+## What this pull request does
 
-> PR reviews may take time depending on backlog and activity.
+- [ ] Adds a new entry
+- [ ] Fixes or updates an existing entry (link, name, description, section)
+- [ ] Moves a discontinued product to the AI Graveyard
+- [ ] Other (docs, formatting)
 
-# Pull Request
+## Entry
 
-Please fill in the sections below. Incomplete submissions may be closed.
+**Name:**
+**Official URL (HTTPS, no tracking parameters):**
+**Section › subsection:**
 
-If you're submitting a tool, just replace `[ ]` with `[x]` where applicable.
+**The line I added** (format: `- [Name](https://example.com) - One neutral sentence ending with a period.`):
 
-## Tool
+```markdown
 
-**Name:** :
-**URL:** :
+```
 
-### Type
+## About the tool
 
-* [ ] Website / SaaS
-* [ ] Open-source repository
-* [ ] Self-hosted tool
-* [ ] AI model
-* [ ] Other
+**What it does, in one or two plain sentences:**
 
-### Relationship
+**Type:** <!-- website / open-source repository / self-hosted app / model / hardware / learning resource -->
 
-* [ ] Creator
-* [ ] Contributor
-* [ ] User
-* [ ] Not affiliated
+**My relationship to it:** <!-- creator / contributor / user / not affiliated -->
 
-## Description
+**Independent evidence that it is real and in use** (at least one link that is not your own site or social account — e.g. repository activity, press, reviews, community discussion):
 
-**What does it do?**
+-
 
-<!-- Keep short -->
+## Checklist
 
-**Why should it be included?**
-
-<!-- Optional -->
-
-## Checks
-
-* [ ] Publicly available
-* [ ] Working link
-* [ ] Not already listed
-* [ ] Added to the correct category
-* [ ] Description is short and neutral
-
-Thanks for contributing.
+- [ ] I searched the repository for the product name **and** its domain; it is not already listed or submitted.
+- [ ] It is publicly available and usable today (no waitlist, no "coming soon").
+- [ ] The link is the official home page, uses HTTPS and has no referral, affiliate or tracking parameters.
+- [ ] The description is one neutral sentence: no superlatives, prices, user counts, emojis or "free / no sign-up" claims.
+- [ ] The entry is in alphabetical order within its subsection.
+- [ ] This pull request changes only the line(s) described above.
