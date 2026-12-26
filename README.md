@@ -424,6 +424,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 
 ### Developer utilities
 
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) — Privacy-first Chrome extension to export ChatGPT, Claude, Gemini, DeepSeek, and Perplexity conversations to clean PDF, Markdown, or JSON locally.
 - [AI Context Linter](https://github.com/MrDwarf7/ai-context-linter) - GitHub Action that lints AI coding context files such as CLAUDE.md, .cursorrules and AGENTS.md for security and structural problems. `open source`
 - [AI SDK](https://ai-sdk.dev) - Open-source TypeScript toolkit for building AI applications and agents with a unified API across model providers. `open source`
 - [ai-i18n](https://github.com/i18n-actions/ai-i18n) - GitHub Action that translates i18n files such as XLIFF and JSON with LLM providers, with glossary support and change detection. `open source`
