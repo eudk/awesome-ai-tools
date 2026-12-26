@@ -2,6 +2,8 @@
 
 Thanks for helping keep this list useful. It is curated: not every tool gets in, and that is what makes the list worth reading. Please read this page before opening a pull request — it takes three minutes and saves both of us a round trip.
 
+⭐ If you use this list yourself, a star helps other people find it. It is entirely optional and has no effect on whether a submission is accepted.
+
 ## What belongs here
 
 A submission should meet all of these:

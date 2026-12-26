@@ -10,6 +10,8 @@ Every entry is one line: a link to the official site and a plain description of 
 
 Well-known products that have shut down or been absorbed are recorded in the [AI Graveyard](AI_GRAVEYARD.md).
 
+⭐ If this list saves you time, a star helps other people find it.
+
 **Jump to:** [Start here](#start-here) · [Models by provider](#models-by-provider) · [Contents](#contents) · [Benchmarks](#benchmarks--leaderboards) · [Recently added](#recently-added) · [Add a tool](#contributing) · [AI Graveyard](AI_GRAVEYARD.md)
 
 ## Start here

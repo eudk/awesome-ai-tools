@@ -26,6 +26,7 @@ h1{font-size:clamp(40px,8vw,84px);line-height:.98;letter-spacing:-.04em;margin:3
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .btn{border:1.5px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14px;text-decoration:none;display:inline-block}
 .btn:hover,.btn[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.star svg{vertical-align:-2px;margin-right:6px}.star:hover svg{fill:currentColor}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0 12px;border-bottom:1.5px solid var(--line)}
 .search{display:flex;align-items:center;gap:10px;border:2px solid var(--line);border-radius:14px;padding:0 14px}
 .search:focus-within{outline:3px solid var(--fg);outline-offset:2px}
@@ -76,7 +77,7 @@ footer a{color:var(--fg)}
   <div class="top">
     <span class="mark">Awesome AI Tools</span>
     <nav>
-      <a class="btn" href="https://github.com/eudk/awesome-ai-tools">GitHub</a>
+      <a class="btn star" href="https://github.com/eudk/awesome-ai-tools"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1L3.2 9.6l6.1-.8z"/></svg>Star on GitHub</a>
       <a class="btn" href="https://github.com/eudk/awesome-ai-tools/blob/main/CONTRIBUTING.md">Add a tool</a>
       <button type="button" class="btn" id="theme" aria-label="Switch between light and dark">Dark</button>
     </nav>
