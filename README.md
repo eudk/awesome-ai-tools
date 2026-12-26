@@ -420,6 +420,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [OrcaCode Review](https://github.com/Continuum-AI-Corp/orca-code-review) - GitHub Action that posts AI review findings inline on pull requests and can fail the check on high-severity issues. `open source`
 - [Qodo](https://www.qodo.ai) - Code-quality platform offering automated pull-request review and test generation for teams.
 - [Snyk Code](https://snyk.io/product/snyk-code/) - Static analysis tool that finds security vulnerabilities in code and suggests fixes, built on the DeepCode engine.
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local CLI, MCP server, and pre-commit gate that checks staged diffs for secrets and missing quality checks. `open source`
 - [squirrelscan](https://squirrelscan.com) - Website audit tool for coding agents that checks SEO, performance, security and accessibility and returns fixes via CLI or MCP.
 
 ### Developer utilities
