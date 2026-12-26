@@ -920,6 +920,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Granola](https://www.granola.ai) - Notepad that captures meeting audio on your device, without a bot joining, and expands your notes.
 - [Krisp](https://krisp.ai) - Removes background noise on calls and adds meeting transcription and notes without a bot.
 - [Otter.ai](https://otter.ai) - Meeting assistant that records, transcribes and summarizes conversations in real time.
+- [Recordist](https://recordist.app) - Records and transcribes calls on your own devices, with no bot joining, and writes notes that link to the exact words.
 - [tl;dv](https://tldv.io) - Records and transcribes meetings in many languages and produces summaries for sales and product teams.
 
 ### Presentations & documents
