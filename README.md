@@ -504,6 +504,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [MCP Registry](https://registry.modelcontextprotocol.io) - Official community-run registry for discovering publicly available MCP servers. `open source`
 - [Metorial](https://metorial.com) - Open-source integration platform that connects AI agents to third-party tools through hosted MCP servers with OAuth and monitoring. `open source`
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io) - Open protocol that standardizes how AI applications connect to external tools, data sources and prompts. `open source`
+- [NeuLume OCR](https://ocr.neulume.ai/en/) - Extracts burned-in subtitles from videos as SRT or WebVTT and OCRs batches of screenshots and images for AI agents, via a local MCP server and agent skills.
 - [Not Human Search](https://nothumansearch.ai) - Search engine that indexes MCP servers and agent-readable sites, queryable through MCP, a REST API or the browser.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, generative-engine optimization, Google Ads and Meta Ads, connected to live data through MCP servers. `open source`
 - [Product Manager Skills](https://github.com/Digidai/product-manager-skills) - Community skill pack with product-management workflows for AI agents. `open source`
