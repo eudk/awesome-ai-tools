@@ -802,6 +802,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Stable Audio](https://stableaudio.com) - Stability AI's music and sound-effect generation models, with open-weight variants and a hosted app.
 - [Suno](https://suno.com) - Generates complete songs with vocals, lyrics and instrumentation from text prompts.
 - [Udio](https://www.udio.com) - Generates songs with vocals and instrumentation from text prompts and lets users extend and remix tracks.
+- [VocalMe](https://vocalme.app) - AI Music Generator that turns a prompt or your lyrics into full songs with vocals.
 - [WaveAI](https://www.wave-ai.net) - Maker of LyricStudio and MelodyStudio, songwriting assistants that suggest lyrics, melodies and chords.
 
 ### Voice & text-to-speech
