@@ -510,6 +510,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) - MCP server that routes image generation requests from coding agents to multiple image models.
 - [Roundtable](https://github.com/askbudi/roundtable) - MCP server that lets one coding assistant delegate tasks to others such as Claude Code, Cursor and Codex. `open source`
 - [Superpowers](https://github.com/obra/superpowers) - Skills library for coding agents that adds structured workflows for planning, test-driven development and debugging. `open source`
+- [Vimplement](https://vimplement-tools.pages.dev) - Hosted MCP server and API toolkit for querying live SEC EDGAR, OFAC SDN, CISA KEV, OpenFDA, and government procurement records.
 - [Vox Director](https://github.com/Alisa0808/vox-director) - Agent skill that turns a topic into a paper-collage explainer video with script, artwork, motion, voice-over and captions; needs an Atlas Cloud API key. `open source`
 
 ### Agent infrastructure & testing
