@@ -348,6 +348,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [AWS AI Services](https://aws.amazon.com/machine-learning/ai-services/) - Amazon's managed APIs for speech, text, vision, translation and document analysis, alongside Bedrock and SageMaker.
 - [Exa](https://exa.ai) - Web search API designed for AI applications and agents, returning full page content and semantic matches.
 - [Foundry Tools (formerly Azure AI services)](https://azure.microsoft.com/en-us/products/ai-foundry/tools) - Microsoft's prebuilt APIs for vision, speech, language, translation and document processing.
+- [Importly](https://www.importly.io) - API that turns a video or audio link into files, transcripts and metadata for apps and AI agents.
 - [Iteration Layer](https://iterationlayer.com) - APIs for document data extraction, image transformation and generation of images, documents and spreadsheets.
 - [Keenable](https://keenable.ai) - Web search index built for AI agents, offering search and page fetch through an API, CLI and MCP server.
 - [Perplexity API Platform](https://docs.perplexity.ai) - Perplexity's developer APIs for web-grounded agents, search results and embeddings.
