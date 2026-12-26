@@ -1,15 +1,14 @@
 ---
-name: 🐛 Bug Report
-about: Report a broken link, typo, or incorrect information.
-title: 'Fix: [Brief Description of Issue]'
-labels: 'bug'
+name: Broken link or outdated entry
+about: Report a dead link, a rebrand, a wrong description or a discontinued product.
+title: 'Fix: [Entry name]'
+labels: 'correction'
 ---
 
-**Describe the issue**
-A clear description of what is wrong.
+**Entry (name and section):**
 
-**Location**
-Please copy and paste the line from the README.md that contains the error.
+**What is wrong:** <!-- dead link / moved to a new URL / renamed / discontinued / description is inaccurate -->
 
-**Suggested Correction**
-If you know the correct link or information, please provide it here.
+**What it should say instead** (with a source if you have one):
+
+If the product has shut down, it will be moved to the AI Graveyard rather than deleted.
