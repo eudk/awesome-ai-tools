@@ -501,6 +501,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Anthropic-maintained directory of plugins for Claude Code, including commands, agents, skills and MCP servers.
 - [Hexis](https://github.com/Bevel-Software/Hexis) - Git-backed platform for managing and sharing skills, tools and context across AI agents through a remote MCP server. `open source` `self-hosted`
 - [II-Commons Skills](https://github.com/Intelligent-Internet/II-Commons-Skills) - Agent skill and CLI for retrieving recent arXiv, PubMed and US policy documents with explicit date cutoffs. `open source`
+- [Magent](https://magentlab.com) - Hosted MCP server that gives AI agents cited clinical calculators and ICD-10-CM, RxNorm and LOINC medical code lookup.
 - [MCP Registry](https://registry.modelcontextprotocol.io) - Official community-run registry for discovering publicly available MCP servers. `open source`
 - [Metorial](https://metorial.com) - Open-source integration platform that connects AI agents to third-party tools through hosted MCP servers with OAuth and monitoring. `open source`
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io) - Open protocol that standardizes how AI applications connect to external tools, data sources and prompts. `open source`
