@@ -498,6 +498,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [AGENTS.md](https://agents.md) - Open convention for a repository file that gives coding agents project-specific instructions. `open source`
 - [API.market MCP Gateway](https://api.market/mcp) - Hosted MCP gateway that lets AI agents discover, subscribe to and call APIs from the API.market catalog.
 - [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) - MCP server that lets AI assistants search scientific papers and retrieve structured experimental data from full texts.
+- [Chroma Audio MCP](https://github.com/haidood/chroma-audio-mcp) - Read-only remote Streamable HTTP and Node.js stdio MCP server exposing 8 tools to search native Win64 and macOS audio plugins, build mixing chains, and verify SHA-256 download checksums. `open source`
 - [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Anthropic-maintained directory of plugins for Claude Code, including commands, agents, skills and MCP servers.
 - [Hexis](https://github.com/Bevel-Software/Hexis) - Git-backed platform for managing and sharing skills, tools and context across AI agents through a remote MCP server. `open source` `self-hosted`
 - [II-Commons Skills](https://github.com/Intelligent-Internet/II-Commons-Skills) - Agent skill and CLI for retrieving recent arXiv, PubMed and US policy documents with explicit date cutoffs. `open source`
