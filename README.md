@@ -716,6 +716,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [HeyVid](https://heyvid.ai) - Generates videos and images from prompts in one web app.
 - [Higgsfield](https://higgsfield.ai) - Video creation platform that wraps many third-party video and image models with camera-motion and effects presets.
 - [invideo AI](https://invideo.io) - Generates edited videos with script, footage, voiceover and subtitles from a text prompt, with a browser editor for changes.
+- [JokeCut](https://jokecut.com) - AI meme and comedy video studio where users pick viral cuts or describe a one-sentence joke idea, preview Shot 1 free, and export watermark-free MP4 clips.
 - [Kling AI](https://klingai.com) - Kuaishou's text- and image-to-video generator with native audio and multi-shot generation.
 - [LTX](https://ltx.io) - Lightricks' open-weight audio-video generation models and the LTX Studio web app built on them.
 - [Luma Dream Machine](https://lumalabs.ai/dream-machine) - Luma AI's app for generating and modifying video and images with its Ray model family.
