@@ -198,6 +198,7 @@ The current models from each major provider. Names change often, so follow each 
 - [Krater](https://krater.ai) - Single app giving access to chat, image, audio and video models from multiple providers.
 - [Meta AI](https://www.meta.ai) - Meta's assistant, available as an app and website and inside WhatsApp, Instagram, Messenger and Meta glasses.
 - [Microsoft Copilot](https://copilot.com) - Microsoft's assistant for chat, search and image creation, with a version integrated into Microsoft 365 apps.
+- [Notchi](https://notch.website/) - Personal AI assistant living in the Mac notch and menu bar, with chats stored locally and bring-your-own-key model access.
 - [Poe](https://poe.com) - Quora's app for chatting with many AI models and community-built bots through one subscription.
 - [Qwen Chat](https://chat.qwen.ai) - Alibaba's chat assistant for the Qwen model family, with coding, search and multimodal features.
 - [Slashspace](https://www.slashspace.ai) - Desktop AI canvas for research with branching chats, side-by-side model comparison and locally stored workspaces.
