@@ -670,7 +670,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 
 - [AI Art ES](https://aiartes.com/reference) - Reference pages of AI art styles and example outputs for prompt writing.
 - [AI Teapot](https://rexwang8.github.io/resource/ai/teapot) - Personal reference page of AI image-generation resources.
-- - [AIGC Ultra Prompt](https://prompts.aigcultra.com) - Free multi-model AI video prompt builder, cross-model syntax converter, and 84-clip reviewed I2V comparison gallery covering 8 video models.
+- [AIGC Ultra Prompt](https://prompts.aigcultra.com) - Free multi-model AI video prompt builder, cross-model syntax converter, and 84-clip reviewed I2V comparison gallery covering 8 video models.
 - [BLIP](https://github.com/salesforce/BLIP) - Salesforce image-captioning and visual question answering model, often used to turn images into prompt text. `open source`
 - [CLIP Interrogator](https://github.com/pharmapsychotic/clip-interrogator) - Generates a text prompt describing an image by combining CLIP and BLIP, for reuse in image generators. `open source`
 - [Clip Retrieval](https://github.com/rom1504/clip-retrieval) - Toolkit for building CLIP embedding indexes and searching large image-text datasets by text or image. `open source`
