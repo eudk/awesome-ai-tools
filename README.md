@@ -512,6 +512,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) - MCP server that routes image generation requests from coding agents to multiple image models.
 - [Roundtable](https://github.com/askbudi/roundtable) - MCP server that lets one coding assistant delegate tasks to others such as Claude Code, Cursor and Codex. `open source`
 - [Superpowers](https://github.com/obra/superpowers) - Skills library for coding agents that adds structured workflows for planning, test-driven development and debugging. `open source`
+- [swarm-it](https://github.com/B1lli/swarm-it) - Schedules parallel Codex CLI, Claude Code, and Gemini CLI workloads with host resource floors, write-scope checks, and prompt-cache pacing. `open source` `self-hosted`
 - [Vox Director](https://github.com/Alisa0808/vox-director) - Agent skill that turns a topic into a paper-collage explainer video with script, artwork, motion, voice-over and captions; needs an Atlas Cloud API key. `open source`
 
 ### Agent infrastructure & testing
