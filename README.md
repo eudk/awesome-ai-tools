@@ -1203,7 +1203,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 ### RAG, memory & data
 
 - [Chroma](https://www.trychroma.com) - Open-source embedding database for retrieval in LLM applications that runs embedded or as a self-hosted server. `open source` `self-hosted`
-- [Firecrawl](https://www.firecrawl.dev) - API and open-source crawler that turns websites into clean Markdown or structured data for LLM applications and agents. `open source`
+- [Firecrawl](https://www.firecrawl.dev) - API, CLI, and MCP for Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor turning websites into clean Markdown or structured data, paired with data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/developer). `open source`
 - [Gestell](https://gestell.ai) - Converts unstructured data into structured, searchable databases for retrieval by AI applications.
 - [LanceDB](https://lancedb.com) - Open-source embedded vector database built on the Lance columnar format for multimodal AI data. `open source` `self-hosted`
 - [LlamaIndex](https://www.llamaindex.ai) - Data framework for connecting LLM applications to documents and databases through ingestion, indexing and retrieval. `open source`
