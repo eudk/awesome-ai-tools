@@ -313,6 +313,7 @@ The current models from each major provider. Names change often, so follow each 
 - [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers) - Hugging Face service that routes requests for Hub models to partner inference providers through one API and bill.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source Python SDK and proxy server that exposes many model providers behind one OpenAI-compatible interface. `open source` `self-hosted`
 - [Manifest](https://manifest.build) - Open-source LLM router that sends each agent request to the cheapest capable model, built for OpenClaw and OpenAI-compatible agents. `open source` `self-hosted`
+- [n8n Free AI API Router](https://github.com/lucasyurisolano-dev/n8n-free-ai-api-router) - Open-source MIT n8n workflow template providing 3-tier automatic AI failover across local Ollama, Gemini free tier, Groq, and OpenRouter `:free` models to prevent `429` rate-limit failures. `open source` `self-hosted`
 - [OmniRoute](https://github.com/diegosouzapw/OmniRoute) - Self-hostable AI gateway with cascading fallback and load balancing across OpenAI, Anthropic, Google and local model providers.
 - [OpenRouter](https://openrouter.ai) - Unified API and marketplace for calling hundreds of models from many providers with one key and automatic routing.
 - [Portkey](https://portkey.ai) - AI gateway and control plane for routing, guardrails, caching and observability across model providers.
