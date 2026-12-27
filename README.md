@@ -763,6 +763,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Riverside](https://riverside.com) - Remote recording studio for podcasts and video with transcription, text-based editing and automatic clip creation.
 - [VEED](https://www.veed.io) - Online video editor with automatic subtitles, translation, avatars and screen recording.
 - [Videobolt](https://www.videobolt.net) - Template-based online maker for intros, music visualizers and promo videos.
+- [VidTidy](https://vidtidy.cn) - Cleans up your own videos by removing burned-in subtitles and watermarks, restoring quality, and checking AI-media traces.
 - [Vimeo Create](https://vimeo.com/create) - Vimeo's template-based video maker for social and marketing clips.
 - [Wave.video](https://wave.video) - Video marketing platform combining an online editor, live streaming, hosting and AI text-to-video tools.
 - [Wisecut](https://www.wisecutvideo.com) - Automatically cuts silences, adds subtitles and balances background music in talking-head videos.
