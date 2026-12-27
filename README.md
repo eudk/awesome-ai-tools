@@ -744,6 +744,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 ### Editing & repurposing
 
+- [AnyMotion](https://anymotion.im) - Browser-based AI video editor that removes pauses, filler words and retakes, executes spoken editing cues while filming, and generates word-synced captions.
 - [CapCut](https://www.capcut.com) - Video editor for mobile, desktop and web with auto-captions, templates and built-in generative tools.
 - [Captions](https://www.captions.ai) - Mobile and web video app for talking-head content with auto-captions, editing and generated presenters.
 - [ClipSpeedAI](https://clipspeed.ai) - Finds highlight moments in long videos and exports them as short clips for streamers and creators.
