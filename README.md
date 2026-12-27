@@ -829,6 +829,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 ### Transcription & dictation
 
 - [AI Dictation](https://aidictation.com) - Voice-to-text app for macOS, Windows, iOS and Android with offline recognition on supported devices and optional cloud cleanup.
+- [Audio Translator](https://audiotranslator.app) - Web workbench that transcribes and translates audio files, video speech tracks, and SRT/VTT subtitles across 40+ languages.
 - [Cue](https://heycue.io) - Desktop voice app for macOS and Windows with push-to-talk dictation and meeting transcription, polishing text with a local model.
 - [Deepgram](https://deepgram.com) - Speech-to-text, text-to-speech and voice-agent APIs for developers.
 - [EKHOS AI](https://ekhos.ai) - Transcribes audio and video files and live recordings, with a built-in proofreading editor.
