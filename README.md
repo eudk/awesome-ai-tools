@@ -738,6 +738,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Elai](https://elai.io) - Generates training and explainer videos with AI avatars and voices from text; part of Panopto.
 - [Hedra](https://www.hedra.com) - Generates expressive talking and singing character videos from an image and audio or text.
 - [HeyGen](https://www.heygen.com) - Generates videos with AI avatars and voices, including translation and lip-sync of existing footage.
+- [NeoUGC](https://neougc.com) - Multi-model AI UGC video ad studio (15 native-audio models) with 9 free no-login creator utilities and a remote MCP server (`neougc.com/mcp`) for Claude, Codex, and Cursor.
 - [Synthesia](https://www.synthesia.io) - Creates presenter-led videos from scripts using AI avatars and voices in many languages, aimed at training and business communication.
 - [Tagshop AI](https://tagshop.ai) - Generates UGC-style video ads and talking-avatar videos from a script or product link.
 - [UGCFast](https://ugcfast.ai) - Generates user-generated-content-style video ads with AI actors in multiple languages.
