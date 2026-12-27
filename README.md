@@ -300,6 +300,7 @@ The current models from each major provider. Names change often, so follow each 
 - [fal](https://fal.ai) - Inference platform specialized in generative media, serving image, video and audio models through fast APIs.
 - [Fireworks AI](https://fireworks.ai) - Inference cloud for serving and fine-tuning open-weight language, image and audio models at low latency.
 - [Google Cloud AI](https://cloud.google.com/products/ai) - Google Cloud's AI portfolio, including Vertex AI and APIs for vision, speech, language and translation.
+- [GreenPT](https://greenpt.com) - Serves open-weight language models through an OpenAI-compatible API that processes requests in the EU by default.
 - [Groq (GroqCloud)](https://groq.com) - Inference cloud known for very fast token generation on open-weight models through an OpenAI-compatible API.
 - [Hugging Face](https://huggingface.co) - Platform for hosting and discovering open models, datasets and demo apps, with libraries and inference services around them.
 - [Microsoft Foundry](https://ai.azure.com) - Microsoft's platform for building AI applications and agents with models from OpenAI, Anthropic, Meta, Microsoft and others.
