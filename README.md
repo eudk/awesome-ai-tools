@@ -929,6 +929,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Gamma](https://gamma.app) - Generates presentations, documents and simple websites from a prompt or outline.
 - [Instafill.ai](https://instafill.ai) - Tool that fills out PDF forms automatically from information you provide or upload.
 - [Microsoft 365 Copilot](https://www.microsoft.com/en-us/microsoft-365-copilot) - Copilot for work accounts, grounded in an organization's Microsoft 365 content and built into Word, Excel, Outlook and Teams.
+- [Oralo](https://oralo.fun) - Teleprompter for iPhone, iPad and Mac that follows your voice on-device and waits when you pause. `open source`
 - [Plus AI](https://plusai.com) - Add-on that generates and edits presentations inside Google Slides and PowerPoint.
 
 ### Tasks & knowledge
