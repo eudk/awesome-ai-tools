@@ -760,6 +760,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Promo.com](https://promo.com) - Online maker for marketing and social video ads using templates, stock footage and AI-assisted creation.
 - [RendrFX](https://www.rendrfx.com) - Template-based online video maker for small businesses.
 - [Repurpose.io](https://repurpose.io) - Automatically reformats and republishes videos, livestreams and podcasts across social platforms.
+- [Riffkit](https://riffkit.ai) - Changes the outfit, person, product or background in an uploaded video, or remakes a short video's structure with your own product.
 - [Riverside](https://riverside.com) - Remote recording studio for podcasts and video with transcription, text-based editing and automatic clip creation.
 - [VEED](https://www.veed.io) - Online video editor with automatic subtitles, translation, avatars and screen recording.
 - [Videobolt](https://www.videobolt.net) - Template-based online maker for intros, music visualizers and promo videos.
