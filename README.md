@@ -926,6 +926,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 - [AnySlide](https://anyslide.app) - Generates slide decks as editable HTML slides or fully rendered images, with support for Chinese, Japanese and Korean text.
 - [Beautiful.ai](https://www.beautiful.ai) - Presentation software that applies design rules automatically and generates slide drafts from prompts.
+- [FlowDeck](https://getflowdeck.xyz) - Converts AI-generated Mermaid flowcharts and structured outlines offline in the browser into editable PowerPoint shapes, Draw.io XML, and SVG.
 - [Gamma](https://gamma.app) - Generates presentations, documents and simple websites from a prompt or outline.
 - [Instafill.ai](https://instafill.ai) - Tool that fills out PDF forms automatically from information you provide or upload.
 - [Microsoft 365 Copilot](https://www.microsoft.com/en-us/microsoft-365-copilot) - Copilot for work accounts, grounded in an organization's Microsoft 365 content and built into Word, Excel, Outlook and Teams.
