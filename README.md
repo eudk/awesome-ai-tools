@@ -354,6 +354,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [Repustate](https://www.repustate.com) - Multilingual sentiment analysis and text analytics API.
 - [Sightengine](https://sightengine.com) - Content moderation API that detects nudity, violence, text and AI-generated media in images and video.
 - [Tavily](https://www.tavily.com) - Search, extract and crawl API that supplies real-time web results to AI agents.
+- [TinyFish](https://tinyfish.ai) - Web tools for AI agents that search the live web, fetch pages as clean content, and run browser automation.
 - [Tavus](https://www.tavus.io) - API for building real-time conversational video agents and personalized avatar videos.
 - [TextRazor](https://www.textrazor.com) - Text analysis API for entity extraction, topic classification and relation detection.
 - [Wit.ai](https://wit.ai) - Meta-owned API for extracting intents and entities from text and speech in chat and voice apps.
