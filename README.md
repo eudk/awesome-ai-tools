@@ -315,6 +315,7 @@ The current models from each major provider. Names change often, so follow each 
 - [Manifest](https://manifest.build) - Open-source LLM router that sends each agent request to the cheapest capable model, built for OpenClaw and OpenAI-compatible agents. `open source` `self-hosted`
 - [OmniRoute](https://github.com/diegosouzapw/OmniRoute) - Self-hostable AI gateway with cascading fallback and load balancing across OpenAI, Anthropic, Google and local model providers.
 - [OpenRouter](https://openrouter.ai) - Unified API and marketplace for calling hundreds of models from many providers with one key and automatic routing.
+- [Outrun](https://outrun.to) - Prepaid OpenAI-compatible AI API with one key for 100+ text, image, video and speech models at published per-model prices.
 - [Portkey](https://portkey.ai) - AI gateway and control plane for routing, guardrails, caching and observability across model providers.
 - [SkillBoss](https://skillboss.co) - OpenAI-compatible gateway that routes requests to models from multiple providers through one API.
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) - Hosted gateway giving one endpoint for many model providers, with routing, fallbacks and usage observability.
