@@ -861,6 +861,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 ### Writing assistants
 
+- [BriskType](https://brisktype.com) - Mac grammar checker and English autocomplete that runs its model on the device, so typed text stays on the Mac.
 - [Free Tegami Tools JP](https://free-tegami-tools.jp) - Japanese-language AI writing tools for ceremonial and business correspondence such as speeches, greetings and letters.
 - [Grammarly](https://www.grammarly.com) - Checks grammar, clarity and tone and offers rewriting suggestions across browsers, documents and email.
 - [Jenni AI](https://jenni.ai) - Writing assistant for academic work with autocomplete, source-based citations and reference formatting.
