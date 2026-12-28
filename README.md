@@ -334,6 +334,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [Scale Labs Leaderboards](https://labs.scale.com/leaderboard) - Scale AI's leaderboards ranking models on frontier, agentic and safety benchmarks.
 - [SWE-bench](https://www.swebench.com) - Benchmark and public leaderboards testing whether AI systems can resolve real issues from open-source GitHub repositories.
 - [Terminal-Bench](https://www.tbench.ai) - Benchmark and leaderboard measuring how well AI agents complete tasks in a command-line environment.
+- [ToolTicker](https://toolticker.tools/) - Ranks AI coding, image, video, and audio tools daily using open linear math across public adoption, velocity, and search signals.
 - [Vals AI](https://www.vals.ai) - Independent evaluations and leaderboards ranking models on professional tasks in fields such as finance, law and software.
 
 ### Model comparison & pricing
