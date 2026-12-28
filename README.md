@@ -1390,6 +1390,7 @@ These tools are for software you own or are authorized to analyze. Install them 
 
 - [Aurcue](https://www.aurcue.com) - Style assistant that suggests colors, outfits, hairstyles and glasses from a single photo.
 - [Misread](https://misread.io) - Scans messages and emails for manipulation tactics such as gaslighting and flags the patterns it finds.
+- [NOVA LOOK](https://ainovastar.com/en/) - AI digital wardrobe, true-light virtual try-on, and daily outfit calendar for iPhone that extracts individual garments from a single mirror selfie.
 - [Songs Like X](https://songslikex.com) - Builds playlists of similar tracks from a song you choose and saves them to Spotify.
 
 ### Other niches
