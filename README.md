@@ -388,6 +388,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - Orchestrator that schedules and coordinates multiple CLI coding agents with quality gates and cost tracking. `open source`
 - [Claude Code](https://claude.com/product/claude-code) - Agentic coding tool from Anthropic that reads a codebase, edits files and runs commands from the terminal, IDE, desktop app or web.
 - [Cline](https://cline.bot) - Open-source coding agent for VS Code, JetBrains, the terminal and desktop that plans and applies changes with user approval. `open source`
+- [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - Open-source (MIT) native Rust and Rune workspace for OpenCode V2 (zero Electron) with parallel multi-project sessions, recursive Missions, Git worktrees, and HTTPS-encrypted mobile remote control.
 - [Codex](https://openai.com/codex/) - OpenAI coding agent that writes, runs and reviews code from a CLI, IDE extension, the ChatGPT apps or the cloud.
 - [Devin](https://devin.ai) - Autonomous software engineering agent from Cognition that plans, writes, tests and submits code changes in a cloud workspace.
 - [Dorothy](https://github.com/Charlie85270/Dorothy) - Desktop app for running several AI coding agents in parallel with automations and a Kanban board. `open source`
