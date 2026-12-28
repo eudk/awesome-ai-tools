@@ -1003,6 +1003,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 ### Sales, marketing & support
 
+- [Airscale](https://airscale.io) - Builds B2B prospect lists, finds verified emails and phone numbers, and enriches leads with AI research.
 - [Autotouch AI](https://www.autotouch.ai) - Sales engagement platform for B2B teams with account research agents, contact enrichment and multichannel outreach sequences.
 - [Decagon](https://decagon.ai) - Customer support agents for enterprises across chat, email and voice.
 - [Fin (Intercom)](https://fin.ai) - Customer service agent that resolves support queries across chat, email, messaging and voice.
