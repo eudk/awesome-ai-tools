@@ -1396,6 +1396,7 @@ These tools are for software you own or are authorized to analyze. Install them 
 
 - [AI for Biz](https://aiforbiz.co) - Suggests possible AI use cases for a business based on a short description of it.
 - [Levity](https://levity.ai) - Automates email and phone workflows for freight brokers and logistics teams, such as quoting, order entry and tracking.
+- [Sophiie AI](https://www.sophiie.ai) - AI receptionist and office manager for trade and service businesses, handling inbound calls, calendar booking, quoting and invoicing with Xero and QuickBooks syncing.
 
 [Back to contents](#contents) · [Suggest an addition to this category](#contributing)
 
