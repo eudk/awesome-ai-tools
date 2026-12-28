@@ -523,6 +523,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [Hlido](https://hlido.eu) - Review site that scores AI agents against their claims and exposes the results through an MCP server.
 - [Inferable](https://github.com/inferablehq/inferable) - Managed runtime for running distributed AI agents with tool calls executed on your own infrastructure. `open source`
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Local proxy that records a coding-agent session and replays it offline or forks it onto another model from a checkpoint. `open source` `self-hosted`
+- [RunsBy.ai](https://www.runsby.ai) - Public ledger that grades AI-run businesses on A0-A5 autonomy levels with sourced revenue records and an MCP server.
 - [Screenpipe](https://github.com/screenpipe/screenpipe) - Source-available desktop app that records and indexes screen and audio locally, then exposes selected context to AI assistants and agent workflows through MCP. `self-hosted`
 - [skill-optimizer](https://github.com/fastxyz/skill-optimizer) - CLI that benchmarks SKILL.md guidance against several models and iteratively rewrites it to improve tool-call accuracy. `open source`
 - [WritBase](https://github.com/Writbase/writbase) - Task management system built for AI agents to create, track and complete work items.
