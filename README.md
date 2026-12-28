@@ -580,7 +580,8 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 
 ### Interfaces & creative toolkits
 
-- [AnythingLLM](https://anythingllm.com) - Open-source desktop and server app for chatting with documents using local or hosted models, with agents and workspaces. `open source` `self-hosted`
+- [aiFetchly](https://www.aifetchly.com) — Open-source, local-first desktop AI agent for business automation, including research, document processing, customer communication, scheduled workflows, plugins, and a local business knowledge library. -
+-  [AnythingLLM](https://anythingllm.com) - Open-source desktop and server app for chatting with documents using local or hosted models, with agents and workspaces. `open source` `self-hosted`
 - [ComfyUI](https://www.comfy.org) - Open-source node-based interface for building image, video and audio generation workflows with diffusion models. `open source` `self-hosted`
 - [Deforum Stable Diffusion](https://github.com/deforum-art/deforum-stable-diffusion) - Open-source notebooks and scripts for generating keyframed animations with Stable Diffusion. `open source` `self-hosted`
 - [InvokeAI](https://github.com/invoke-ai/InvokeAI) - Open-source creative engine for image generation with a canvas-based interface, node workflows and model management. `open source` `self-hosted`
