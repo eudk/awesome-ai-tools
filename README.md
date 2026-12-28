@@ -600,6 +600,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 
 - [Adobe Firefly](https://firefly.adobe.com) - Adobe's generative image, video and audio app, also built into Photoshop and other Creative Cloud tools.
 - [Artbreeder](https://artbreeder.com) - Creates and remixes portraits, characters and landscapes by blending images and adjusting visual traits collaboratively.
+- [Arui.AI](https://arui.ai) - Multi-model browser studio unifying image, video, audio, and 3D generation workflows on a single canvas.
 - [Bing Image Creator](https://www.bing.com/images/create) - Microsoft's image generator in Bing and Copilot, offering a choice of Microsoft and OpenAI image models.
 - [Civitai](https://civitai.com) - Community hub for sharing and downloading open image and video model checkpoints, LoRAs and example prompts, with on-site generation.
 - [Deep Dream Generator](https://deepdreamgenerator.com) - Online generator and community for creating images with text-to-image models and the original DeepDream style effects.
