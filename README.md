@@ -662,6 +662,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [VSCO](https://www.vsco.co) - Photography app and community with film-style presets and editing tools for photos and video.
 - [Waifu2x](https://waifu2x.udp.jp) - Online demo of the waifu2x upscaler for enlarging and denoising anime-style art and photos.
 - [YouCam Makeup](https://www.perfectcorp.com/consumer/apps/ymk) - Virtual makeup and selfie retouching app with real-time try-on of beauty looks.
+- [ZEnhancer Image Upscaler](https://enhancerfree.com/image-upscaler) - Browser-based AI image upscaler exporting 2K, 4K, and 8K PNG, JPG, and WebP photos with no watermark and built-in downsize protection.
 
 ### Avatars, headshots & portraits
 
