@@ -771,6 +771,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 - [AVCLabs Video Enhancer AI](https://www.avclabs.com/video-enhancer-ai) - Desktop software that upscales, denoises and restores low-resolution video footage.
 - [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) - Open-source tool for real-time face swapping on a webcam feed or video using a single reference image. `open source` `self-hosted`
+- [SubExtractor](https://www.subextractor.com) - Extracts hardcoded video subtitles via OCR, converts Blu-ray PGS and VobSub bitmaps to SRT, and transcribes speech into bilingual captions.
 - [TubePrompter](https://tubeprompter.com) - Converts existing online videos into text prompts for video and image generators.
 
 [Back to contents](#contents) · [Suggest an addition to this category](#contributing)
