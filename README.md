@@ -739,6 +739,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Hedra](https://www.hedra.com) - Generates expressive talking and singing character videos from an image and audio or text.
 - [HeyGen](https://www.heygen.com) - Generates videos with AI avatars and voices, including translation and lip-sync of existing footage.
 - [Synthesia](https://www.synthesia.io) - Creates presenter-led videos from scripts using AI avatars and voices in many languages, aimed at training and business communication.
+- [NENE Video](https://nene.video) - AI motion graphics and 60fps code-rendered product launch video generator, also usable from Claude Code and coding agents via zero-auth remote MCP.
 - [Tagshop AI](https://tagshop.ai) - Generates UGC-style video ads and talking-avatar videos from a script or product link.
 - [UGCFast](https://ugcfast.ai) - Generates user-generated-content-style video ads with AI actors in multiple languages.
 
