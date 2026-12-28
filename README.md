@@ -323,6 +323,7 @@ The current models from each major provider. Names change often, so follow each 
 
 Rankings change every few weeks, so these are links to live leaderboards rather than copied scores.
 
+- [airbench](https://airbench.ai/leaderboard) - Benchmark and leaderboard that scores AI agents as people run them, model plus harness, hosted or on local GPUs.
 - [ARC Prize Leaderboard](https://arcprize.org/leaderboard) - Leaderboard for the ARC-AGI benchmarks, which test how well AI systems solve novel reasoning puzzles, shown with cost per task.
 - [Arena (formerly LMArena)](https://arena.ai) - Public platform that ranks AI models through anonymous side-by-side comparisons voted on by users.
 - [Artificial Analysis](https://artificialanalysis.ai) - Independent benchmarking site comparing AI models and API providers on quality, speed and price.
