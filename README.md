@@ -242,7 +242,7 @@ The current models from each major provider. Names change often, so follow each 
 - [Elicit](https://elicit.com) - Finds academic papers and extracts data into tables to support literature and systematic reviews.
 - [GetPaperFast](https://www.getpaperfast.com) - Summarizes research papers and exports the summaries in multiple languages.
 - [International Journal of Machine Learning and Cybernetics](https://www.springer.com/journal/13042) - Peer-reviewed Springer journal publishing research on machine learning, cybernetics and intelligent systems.
-- [IPtorch](https://iptorch.com) - Mechanical prior-art patent search and element-by-element claim-chart generator across 7.2M US grants (1976+) and EP publications (Dec 1978+), with a free no-key MCP server and pay-per-run exports.
+- [IPtorch](https://iptorch.com) - Mechanical prior-art patent search and element-by-element claim-chart generator across 6.2M US grants (1976+) and EP publications (Dec 1978+), with a free no-key MCP server and pay-per-run exports.
 - [Journal of Artificial Intelligence Research](https://www.jair.org/index.php/jair) - Open-access, peer-reviewed journal publishing research across all areas of artificial intelligence.
 - [ResearchRabbit](https://www.researchrabbit.ai) - Maps related papers and authors from a seed collection to help explore a research field.
 - [SciSpace](https://scispace.com) - Research workspace for searching papers, chatting with PDFs and extracting data for literature reviews.
