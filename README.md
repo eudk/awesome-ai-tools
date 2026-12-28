@@ -239,6 +239,7 @@ The current models from each major provider. Names change often, so follow each 
 - [CiteMe](https://citeme.app) - Citation generator that searches scholarly databases and formats references in many styles, with browser and word-processor add-ons.
 - [Connected Papers](https://www.connectedpapers.com) - Builds a visual graph of papers related to a starting paper.
 - [Consensus](https://consensus.app) - Search engine that answers research questions with summaries drawn from peer-reviewed papers.
+- [DWork Research](https://dwork.ai) - Academic research workspace that searches open scholarly databases, verifies extracted evidence against abstracts, and exports PRISMA 2020 matrices and slides.
 - [Elicit](https://elicit.com) - Finds academic papers and extracts data into tables to support literature and systematic reviews.
 - [GetPaperFast](https://www.getpaperfast.com) - Summarizes research papers and exports the summaries in multiple languages.
 - [International Journal of Machine Learning and Cybernetics](https://www.springer.com/journal/13042) - Peer-reviewed Springer journal publishing research on machine learning, cybernetics and intelligent systems.
