@@ -586,6 +586,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [InvokeAI](https://github.com/invoke-ai/InvokeAI) - Open-source creative engine for image generation with a canvas-based interface, node workflows and model management. `open source` `self-hosted`
 - [LibreChat](https://www.librechat.ai) - Open-source, self-hosted chat interface that unifies many model providers with agents, MCP tools and multi-user support. `open source` `self-hosted`
 - [Open WebUI](https://openwebui.com) - Self-hosted web chat interface for Ollama and OpenAI-compatible APIs with RAG, tools and multi-user management. `self-hosted`
+- [Phosphene](https://phosphene.video) - Offline Apple Silicon desktop studio for local AI video with sound, images, speech and music, with built-in MCP agent tools. `open source` `self-hosted`
 - [Stable Diffusion web UI (AUTOMATIC1111)](https://github.com/AUTOMATIC1111/stable-diffusion-webui) - Browser interface for running Stable Diffusion locally, with text-to-image, image-to-image, inpainting and an extension ecosystem. `open source` `self-hosted`
 
 [Back to contents](#contents) · [Suggest an addition to this category](#contributing)
