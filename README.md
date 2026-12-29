@@ -725,6 +725,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [MaxVideoAI](https://maxvideoai.com) - Hub for generating video through several third-party video models from one interface.
 - [Pika](https://pika.art) - Video generation platform for creating and editing short clips and effects from text, images and existing video.
 - [PixVerse](https://pixverse.ai) - Video generation app and model family for text- and image-to-video clips, with web, mobile and API access.
+- [Renderzy](https://renderzy.com) - Pay-as-you-go web studio and REST API for generating text-to-video, image-to-video, and image assets across multiple generative models.
 - [Runway](https://runwayml.com) - Generative video platform with text- and image-to-video models and editing tools for filmmakers and creators.
 - [Seedance](https://seed.bytedance.com/en/models) - ByteDance's model line for generating video from text prompts and reference images.
 - [ShortsKit.ai](https://shortskit.ai) - Generates short-form vertical videos for social platforms.
