@@ -915,6 +915,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 ### Meetings & notes
 
 - [Convo](https://www.itsconvo.com) - Meeting assistant that listens live, suggests responses during calls and automates follow-up tasks.
+- [Cotton](https://www.heycotton.app/) - Cotton listens, writes the notes, and makes a page for each person with their own promises to tick off.
 - [Fathom](https://fathom.video) - Meeting assistant that records, transcribes, highlights and summarizes calls.
 - [Fireflies.ai](https://fireflies.ai) - Meeting assistant that joins calls to record, transcribe and summarize them, with searchable transcripts.
 - [Granola](https://www.granola.ai) - Notepad that captures meeting audio on your device, without a bot joining, and expands your notes.
