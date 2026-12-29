@@ -317,6 +317,7 @@ The current models from each major provider. Names change often, so follow each 
 - [OpenRouter](https://openrouter.ai) - Unified API and marketplace for calling hundreds of models from many providers with one key and automatic routing.
 - [Portkey](https://portkey.ai) - AI gateway and control plane for routing, guardrails, caching and observability across model providers.
 - [SkillBoss](https://skillboss.co) - OpenAI-compatible gateway that routes requests to models from multiple providers through one API.
+- [TheRouter](https://therouter.ai) - Unified AI gateway and governance control plane with automatic failover and regional edge routing for coding teams.
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) - Hosted gateway giving one endpoint for many model providers, with routing, fallbacks and usage observability.
 
 ### Benchmarks & leaderboards
