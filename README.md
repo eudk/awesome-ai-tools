@@ -631,6 +631,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [AirBrush](https://airbrush.com) - Portrait retouching app for mobile and desktop with skin smoothing, reshaping and background tools.
 - [BeFunky](https://www.befunky.com) - Online photo editor, collage maker and graphic design tool with automatic enhancement and background removal.
 - [Bigjpg](https://bigjpg.com) - Online upscaler that enlarges images, particularly anime-style artwork and illustrations, using neural networks.
+- [Borrow Anything](https://borrowanything.app) - Mobile photo outfit try-on app for iPhone and Android that puts the exact coat, dress, accessories, hair or tattoo from any reference photo onto your own photo, with automatic server photo deletion.
 - [Claid.ai](https://claid.ai) - Product-photo enhancement, background generation and upscaling for e-commerce, available as an app and an API.
 - [Clipdrop](https://clipdrop.co) - Set of image tools for background removal, relighting, upscaling, cleanup and generation, owned by Jasper.
 - [Deep Angel](https://deepangel.media.mit.edu) - MIT Media Lab art and research project that detects and erases objects from photos to illustrate media manipulation.
