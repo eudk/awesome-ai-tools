@@ -771,6 +771,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 - [AVCLabs Video Enhancer AI](https://www.avclabs.com/video-enhancer-ai) - Desktop software that upscales, denoises and restores low-resolution video footage.
 - [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) - Open-source tool for real-time face swapping on a webcam feed or video using a single reference image. `open source` `self-hosted`
+- [Puriora](https://puriora.com) - Browser-based AI video subtitle and text remover that erases hardcoded captions, titles and timestamps without blur patches or cropping, alongside free local browser SRT/VTT and MP4 subtitle utilities.
 - [TubePrompter](https://tubeprompter.com) - Converts existing online videos into text prompts for video and image generators.
 
 [Back to contents](#contents) · [Suggest an addition to this category](#contributing)
