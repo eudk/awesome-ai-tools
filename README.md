@@ -473,6 +473,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [OpenFang](https://github.com/RightNow-AI/openfang) - Agent operating system written in Rust that ships as a single binary and runs scheduled autonomous agents. `open source` `self-hosted`
 - [Orkas](https://orkas.ai) - Desktop workspace where a coordinating agent plans work and dispatches specialist agents, storing data and API keys on the user's machine. `open source`
 - [Perplexity Computer](https://www.perplexity.ai/hub/blog/introducing-perplexity-computer) - Cloud agent from Perplexity that splits a goal into subtasks and routes them to different AI models.
+- [Pippa](https://heypippa.app/en/) - Native macOS desktop agent that organizes files, emails, calendar events and forms locally on Apple silicon with one-click undo. `open source` `self-hosted`
 - [Rakazo](https://github.com/elie222/rakazo) - Self-hostable platform for persistent bots, each with its own memory, scheduled routines, connected apps and sandboxed computer. `open source` `self-hosted`
 - [Sistava](https://sistava.com) - Platform for deploying multiple business agents reachable through chat, email, voice and API channels.
 - [Skales](https://skales.app) - Local-first desktop AI agent that runs recurring tasks, browser and desktop automation and multi-agent teams with cloud or local models. `self-hosted`
