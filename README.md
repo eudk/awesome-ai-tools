@@ -441,6 +441,8 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 
 ## Agents & Automation
 
+- [RankInPublic MCP](https://rankinpublic.xyz/mcp) — Zero-auth remote MCP server & keyless REST API for AI agents to submit SaaS/AI products to a DR 55 launch directory.
+
 <img src="assets/icons/agents.svg" width="28" height="28" align="absmiddle" alt=""> *Agent frameworks, ready-made agents and the tooling around them.*
 
 **In this section:** [Agent frameworks](#agent-frameworks) · [Personal & general-purpose agents](#personal--general-purpose-agents) · [OpenClaw ecosystem](#openclaw-ecosystem) · [Agent skills, plugins & MCP](#agent-skills-plugins--mcp) · [Agent infrastructure & testing](#agent-infrastructure--testing) · [Workflow automation](#workflow-automation) · [Browser & web agents](#browser--web-agents)
