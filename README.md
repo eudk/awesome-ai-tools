@@ -309,6 +309,7 @@ The current models from each major provider. Names change often, so follow each 
 
 ### Gateways & routers
 
+- [AISIX](https://api7.ai/ai-gateway) - Self-hosted Rust gateway that routes model requests and MCP tool calls for AI agents. `open source` `self-hosted`
 - [Bifrost](https://github.com/maximhq/bifrost) - Open-source, OpenAI-compatible LLM gateway written in Go with multi-provider routing, failover, usage controls and MCP support. `open source` `self-hosted`
 - [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers) - Hugging Face service that routes requests for Hub models to partner inference providers through one API and bill.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source Python SDK and proxy server that exposes many model providers behind one OpenAI-compatible interface. `open source` `self-hosted`
