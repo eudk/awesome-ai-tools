@@ -662,6 +662,8 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [VSCO](https://www.vsco.co) - Photography app and community with film-style presets and editing tools for photos and video.
 - [Waifu2x](https://waifu2x.udp.jp) - Online demo of the waifu2x upscaler for enlarging and denoising anime-style art and photos.
 - [YouCam Makeup](https://www.perfectcorp.com/consumer/apps/ymk) - Virtual makeup and selfie retouching app with real-time try-on of beauty looks.
+- [PixBrisk](https://pixbrisk.com/en) - Client-first visual lab for e-commerce pure-white RGB(255,255,255) checks, 85% Amazon framing, exact-KB compression, 300/600 DPI injection, and local HEIC conversion.
+- [VeriBooth](https://veribooth.com/en) - Privacy-first 12-point biometric passport & visa photo pre-check studio across 10 languages with zero facial alteration (STRICT_BIOMETRIC) and 300 DPI 4x6 print sheets.
 
 ### Avatars, headshots & portraits
 
