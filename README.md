@@ -398,6 +398,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [LoopTroop](https://github.com/looptroop-ai/LoopTroop) - Local open-source GUI that plans coding tickets with a multi-model council and runs them as isolated tasks with retry loops on OpenCode. `open source` `self-hosted`
 - [OpenCode](https://opencode.ai) - Open-source coding agent for the terminal, desktop and IDE that connects to models from any provider. `open source`
 - [poorcoder](https://github.com/vgrichina/poorcoder) - Bash scripts for using web-based AI assistants in a terminal coding workflow. `open source`
+- [TheGitAI](https://thegit.ai) - Multimodal AI coding agent with a CLI, desktop app and optional computer use on Linux (Wayland and X11), macOS and Windows 11.
 - [Warp](https://www.warp.dev) - Terminal reworked as an agentic development environment where developers run and supervise coding agents locally and in the cloud. `open source`
 
 ### App & website builders
