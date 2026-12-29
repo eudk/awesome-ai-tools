@@ -975,6 +975,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 ### 3D & games
 
 - [Meshy](https://www.meshy.ai) - Generates textured 3D models from text or images for games, 3D printing and prototyping.
+- [outprinted](https://outprinted.com) - Local-first desktop parametric CAD app and MCP server that lets coding agents generate editable Python build123d models for 3D printing. `open source` `self-hosted`
 - [Rosebud AI](https://rosebud.ai) - Builds browser games and interactive 3D apps from natural-language prompts.
 - [Scenario](https://www.scenario.com) - Generates style-consistent game art and production assets using custom-trained image models.
 - [Spline](https://spline.design) - Browser-based 3D design tool for interactive web scenes, with text- and image-to-3D generation.
