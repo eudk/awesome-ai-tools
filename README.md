@@ -431,6 +431,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [ai-i18n](https://github.com/i18n-actions/ai-i18n) - GitHub Action that translates i18n files such as XLIFF and JSON with LLM providers, with glossary support and change detection. `open source`
 - [Antigravity Link](https://github.com/cafeTechne/antigravity-link-extension) - Extension that mirrors Google Antigravity chat sessions to a phone and exposes a local HTTP API and MCP tools. `open source`
 - [Codeflash](https://www.codeflash.ai) - Finds faster versions of Python code and verifies them with tests and benchmarks before proposing changes.
+- [DSH Explore](https://dshapp.ai/) - Helps developers preview AI-built interactions and draft prompts for variations in DeepSeek Harness.
 - [Havoptic](https://havoptic.com) - Release tracker that aggregates changelogs for AI coding tools such as Cursor, Codex CLI and Gemini CLI.
 - [Markstream](https://github.com/Simon-He95/markstream-vue) - Streaming Markdown renderer for AI chat interfaces with Vue, React, Svelte and Angular bindings plus Mermaid, KaTeX and code highlighting. `open source`
 - [onUI](https://github.com/onllm-dev/onUI) - Browser extension and MCP server for annotating web UI elements and sending the feedback to coding agents. `open source`
