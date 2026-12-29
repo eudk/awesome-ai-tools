@@ -728,6 +728,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Runway](https://runwayml.com) - Generative video platform with text- and image-to-video models and editing tools for filmmakers and creators.
 - [Seedance](https://seed.bytedance.com/en/models) - ByteDance's model line for generating video from text prompts and reference images.
 - [ShortsKit.ai](https://shortskit.ai) - Generates short-form vertical videos for social platforms.
+- [VibeMe AI](https://www.vibemeai.net/) - Turns songs, audio tracks, and portraits into storyboarded AI music videos and lip-sync clips.
 - [VideoGen](https://videogen.io) - Turns prompts, scripts and articles into edited videos with voiceover, subtitles and b-roll.
 - [Vidu](https://www.vidu.com) - ShengShu's video generator for text-, image- and reference-to-video clips with native audio, with an API.
 - [Wan](https://wan.video) - Alibaba's video generation model family; earlier versions were released as open weights.
