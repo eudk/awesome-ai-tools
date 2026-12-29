@@ -236,6 +236,7 @@ The current models from each major provider. Names change often, so follow each 
 ### Papers & literature
 
 - [arXiv](https://arxiv.org) - Open-access preprint server where most machine learning and AI research papers first appear.
+- [CiteCheck](https://chuktaiwai.com/citecheck/) - Verifies academic DOIs and detects hallucinated references against Crossref and OpenAlex via web UI, API, and MCP server. `open source` `self-hosted`
 - [CiteMe](https://citeme.app) - Citation generator that searches scholarly databases and formats references in many styles, with browser and word-processor add-ons.
 - [Connected Papers](https://www.connectedpapers.com) - Builds a visual graph of papers related to a starting paper.
 - [Consensus](https://consensus.app) - Search engine that answers research questions with summaries drawn from peer-reviewed papers.
