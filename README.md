@@ -877,6 +877,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Describely (by Copysmith)](https://describely.ai) - Generates and enriches e-commerce product descriptions, titles and metadata in bulk; successor to the Copysmith copywriting tool.
 - [Jasper](https://www.jasper.ai) - Marketing-focused AI platform for generating and managing on-brand copy and campaign content.
 - [Letterfork](https://letterfork.com) - Rewrites a newsletter into platform-specific social posts in the author's own writing voice.
+- [Publora](https://publora.com) - Schedules and publishes posts to ten social networks from a calendar, a REST API or an MCP server for AI assistants.
 - [SocialBu](https://socialbu.com) - Social media management platform for scheduling, publishing, monitoring and automating posts across major networks.
 - [SocialStudio](https://www.socialstudio.ai) - Generates and schedules social media posts, images and flyers for businesses.
 - [Typeface](https://typeface.ai) - Enterprise platform that generates and personalizes on-brand marketing text, images and video across campaigns and channels.
