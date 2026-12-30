@@ -430,6 +430,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [AI SDK](https://ai-sdk.dev) - Open-source TypeScript toolkit for building AI applications and agents with a unified API across model providers. `open source`
 - [ai-i18n](https://github.com/i18n-actions/ai-i18n) - GitHub Action that translates i18n files such as XLIFF and JSON with LLM providers, with glossary support and change detection. `open source`
 - [Antigravity Link](https://github.com/cafeTechne/antigravity-link-extension) - Extension that mirrors Google Antigravity chat sessions to a phone and exposes a local HTTP API and MCP tools. `open source`
+- [claude-kk](https://claude.kk666.best) - Desktop client that sets up Claude Code locally; no accounts or API endpoints provided, users sign in with their own Anthropic account.
 - [Codeflash](https://www.codeflash.ai) - Finds faster versions of Python code and verifies them with tests and benchmarks before proposing changes.
 - [Havoptic](https://havoptic.com) - Release tracker that aggregates changelogs for AI coding tools such as Cursor, Codex CLI and Gemini CLI.
 - [Markstream](https://github.com/Simon-He95/markstream-vue) - Streaming Markdown renderer for AI chat interfaces with Vue, React, Svelte and Angular bindings plus Mermaid, KaTeX and code highlighting. `open source`
