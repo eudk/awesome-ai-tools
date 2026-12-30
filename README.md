@@ -406,6 +406,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [Berrry](https://berrry.app) - Turns Twitter posts and Reddit content into small generated web apps.
 - [Bolt.new](https://bolt.new) - In-browser builder from StackBlitz that generates, runs and deploys web applications from prompts using WebContainers.
 - [Durable](https://durable.com) - Generates a small-business website from a short prompt, with built-in CRM, booking and search visibility tools.
+- [FluxNative](https://fluxnative.app) - Builds React Native (Expo) apps from chat, signs iOS and Android builds in the cloud, and uploads them to TestFlight and Google Play.
 - [Framer](https://www.framer.com) - Visual website builder with AI page generation, translation and text rewriting.
 - [Kleap](https://kleap.co) - Website builder that generates a complete, editable site or app from a plain-language description.
 - [Lovable](https://lovable.dev) - Chat-driven builder that generates and hosts full-stack web applications, with code synced to GitHub.
