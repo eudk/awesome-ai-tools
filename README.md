@@ -508,6 +508,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io) - Open protocol that standardizes how AI applications connect to external tools, data sources and prompts. `open source`
 - [Not Human Search](https://nothumansearch.ai) - Search engine that indexes MCP servers and agent-readable sites, queryable through MCP, a REST API or the browser.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, generative-engine optimization, Google Ads and Meta Ads, connected to live data through MCP servers. `open source`
+- [Nosta](https://nosta.dev) - Remote MCP workspace and CLI plugin for running repeatable team AI workflows with human approval gates and interactive web apps.
 - [Product Manager Skills](https://github.com/Digidai/product-manager-skills) - Community skill pack with product-management workflows for AI agents. `open source`
 - [prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) - MCP server that routes image generation requests from coding agents to multiple image models.
 - [Roundtable](https://github.com/askbudi/roundtable) - MCP server that lets one coding assistant delegate tasks to others such as Claude Code, Cursor and Codex. `open source`
