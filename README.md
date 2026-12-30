@@ -513,6 +513,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [Roundtable](https://github.com/askbudi/roundtable) - MCP server that lets one coding assistant delegate tasks to others such as Claude Code, Cursor and Codex. `open source`
 - [Superpowers](https://github.com/obra/superpowers) - Skills library for coding agents that adds structured workflows for planning, test-driven development and debugging. `open source`
 - [Vox Director](https://github.com/Alisa0808/vox-director) - Agent skill that turns a topic into a paper-collage explainer video with script, artwork, motion, voice-over and captions; needs an Atlas Cloud API key. `open source`
+- [WareRushAI MCP](https://warerushai.com/guide/developers-mcp-connector) - Official remote MCP server (Streamable HTTP + OAuth 2.1, listed on the Official MCP Registry as `com.warerushai/warerushai`) for multi-channel e-commerce inventory, orders and EU invoicing.
 
 ### Agent infrastructure & testing
 
