@@ -1034,6 +1034,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 ### Courses
 
+- [AI TV](https://tzedek.me/en/ai-tv) - Learning platform by Yaakov Tzedek with short video courses and interactive courses on using AI tools.
 - [Artificial Intelligence Nanodegree (Udacity)](https://www.udacity.com/course/ai-artificial-intelligence-nanodegree--nd898) - Udacity program on classical AI covering search, planning, adversarial game playing and probabilistic models.
 - [Coursera](https://www.coursera.org) - Online course platform hosting university and industry programs, including widely used machine learning courses.
 - [DeepLearning.AI](https://www.deeplearning.ai) - Andrew Ng's education company offering courses and specializations on machine learning, deep learning and generative AI.
