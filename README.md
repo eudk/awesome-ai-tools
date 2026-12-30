@@ -850,6 +850,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [LALAL.AI](https://www.lalal.ai) - Separates vocals, instruments and noise from audio and video files.
 - [LANDR](https://www.landr.com) - Automated mastering service combined with distribution, plugins, samples and collaboration tools for musicians.
 - [Moises](https://moises.ai) - Practice app for musicians that separates stems, detects chords and changes pitch or tempo.
+- [VocalSpark](https://vocalspark.app) - AI vocal coaching app and browser pitch-tracking tools that analyze singing range, pitch accuracy and daily vocal exercises.
 
 [Back to contents](#contents) · [Suggest an addition to this category](#contributing)
 
