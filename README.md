@@ -498,6 +498,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 Skills, plugins and MCP servers run with your agent's permissions. Review the source of any third-party extension before installing it.
 
 - [AGENTS.md](https://agents.md) - Open convention for a repository file that gives coding agents project-specific instructions. `open source`
+- [AI Sub Helper MCP](https://github.com/plusdodo/ai-sub-helper-mcp) - Zero-dependency MCP server for comparing AI coding subscription plans and diagnosing common payment or quota errors. `open source`
 - [API.market MCP Gateway](https://api.market/mcp) - Hosted MCP gateway that lets AI agents discover, subscribe to and call APIs from the API.market catalog.
 - [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) - MCP server that lets AI assistants search scientific papers and retrieve structured experimental data from full texts.
 - [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Anthropic-maintained directory of plugins for Claude Code, including commands, agents, skills and MCP servers.
