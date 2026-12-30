@@ -713,6 +713,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Dreamina](https://dreamina.capcut.com) - ByteDance's creative app for generating video and images with its Seedance and Seedream models.
 - [Fliki](https://fliki.ai) - Turns scripts, blog posts and slides into narrated videos using AI voices and stock or generated media.
 - [Gemini Omni](https://gemini.google/overview/video-generation/) - Google's video generation and conversational video editing model, available in the Gemini app and Gemini API.
+- [GenMagic](https://genmagic.co) - Pay-per-result studio, OpenAI-compatible REST API and remote MCP server for 43 video models (Veo 3.1, Seedance 2.6, Kling 4.5, Meta Muse Video 2, Wan 3.0, HappyWan) plus image, voice and music on one prepaid balance.
 - [Google Flow (Veo)](https://labs.google/fx/tools/flow) - Google's filmmaking tool built on its Veo video models, with scene building, extension and editing controls.
 - [Hailuo AI](https://hailuoai.video) - MiniMax's consumer video generator for text-to-video and image-to-video clips.
 - [HeyVid](https://heyvid.ai) - Generates videos and images from prompts in one web app.
