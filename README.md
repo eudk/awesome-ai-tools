@@ -657,6 +657,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [Remini](https://www.remini.ai) - Mobile and web app that restores and sharpens old, blurry or low-resolution photos and videos.
 - [Remove.bg](https://www.remove.bg) - Removes image backgrounds automatically, with an API and plugins for design tools.
 - [Snapseed](https://play.google.com/store/apps/details?id=com.niksoftware.snapseed) - Google's mobile photo editor with selective adjustments, healing and filter tools.
+- [SnipBG](https://snipbg.runlocaltools.com/) - Removes image backgrounds in the browser with an on-device model, exporting a transparent PNG without uploading the photo.
 - [Topaz Labs](https://www.topazlabs.com) - Desktop and cloud software for upscaling, denoising and sharpening photos and video.
 - [TouchRetouch](https://www.adva-soft.com/touchretouch/) - Mobile app for removing unwanted objects, lines and blemishes from photos.
 - [VSCO](https://www.vsco.co) - Photography app and community with film-style presets and editing tools for photos and video.
