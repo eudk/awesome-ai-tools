@@ -1176,6 +1176,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [JetBrains Student Pack](https://www.jetbrains.com/academy/student-pack/) - Educational license giving verified students and teachers access to JetBrains IDEs such as PyCharm, IntelliJ IDEA and WebStorm.
 
 [Back to contents](#contents) · [Suggest an addition to this category](#contributing)
+- [Frontier](https://frontierresearch.co/pro?utm_source=awesome-ai-tools&utm_medium=partner&utm_campaign=jan2027-partner-unlock) - OpenAlex, ORCID, and Crossref citation impact (FWCI), h-index percentiles, BibTeX verification, and retraction checks. Free unlimited web checks plus 50% off Frontier Pro ($19/mo to $9.50/mo, $190/yr to $95/yr) and dated Citation Evidence Reports ($49 to $24.50) for students, PhDs, and educators with code `ACADEMIC50` ([direct checkout](https://buy.stripe.com/7sYdRa5TDgxndZHfxk67S0p?prefilled_promo_code=ACADEMIC50&client_reference_id=awesome-ai-tools)).
 
 ## LLMOps & Infrastructure
 
