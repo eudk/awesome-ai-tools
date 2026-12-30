@@ -629,6 +629,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 
 - [AI Gahaku](https://ai-art.tokyo/en) - Turns portrait photos into paintings in the styles of classical and modern masters.
 - [AirBrush](https://airbrush.com) - Portrait retouching app for mobile and desktop with skin smoothing, reshaping and background tools.
+- [APEXER](https://apexerai.com/en) - E-commerce visual production and store operations workflow platform (focused on product images, virtual try-on, detail-page layouts, product video, and desktop AI Canvas) with 7 free, zero-login client-side browser preflight utilities at [apexerai.com/en/free-tools](https://apexerai.com/en/free-tools).
 - [BeFunky](https://www.befunky.com) - Online photo editor, collage maker and graphic design tool with automatic enhancement and background removal.
 - [Bigjpg](https://bigjpg.com) - Online upscaler that enlarges images, particularly anime-style artwork and illustrations, using neural networks.
 - [Claid.ai](https://claid.ai) - Product-photo enhancement, background generation and upscaling for e-commerce, available as an app and an API.
