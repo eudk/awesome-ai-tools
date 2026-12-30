@@ -341,6 +341,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [AI Models Catalog](https://github.com/i-need-token/ai-models) - Structured YAML catalog of AI models and providers with pricing, context windows, modalities and capabilities.
 - [HandyAI](https://handyai.tools) - Browser-based token counter and API cost calculator for Claude, GPT and Gemini models.
 - [Price Per Token](https://pricepertoken.com) - Compares LLM API pricing across providers, with token counters, cost calculators and benchmark data.
+- [VoiceAIEval](https://voiceaieval.com/calculators/voice-ai-cost/) - Independent AI voice agent and speech API pricing benchmark and interactive 10,000-minute monthly bill calculator backed by an open MIT dataset.
 
 ### Specialized AI APIs
 
