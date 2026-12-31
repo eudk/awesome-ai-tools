@@ -1422,6 +1422,7 @@ These tools are for software you own or are authorized to analyze. Install them 
 ### Lists & references
 
 - [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) - Curated list of bootstrapped, pre-seed and angel-funded AI products built by independent founders.
+- [The Late Edition](https://lidnight.app/en/intel/) - Primary-source developer changelog tracking AI coding CLI releases, model deprecations, rate limits, and provider outages with citations.
 
 ### Prompt libraries
 
