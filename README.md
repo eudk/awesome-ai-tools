@@ -317,6 +317,7 @@ The current models from each major provider. Names change often, so follow each 
 - [OpenRouter](https://openrouter.ai) - Unified API and marketplace for calling hundreds of models from many providers with one key and automatic routing.
 - [Portkey](https://portkey.ai) - AI gateway and control plane for routing, guardrails, caching and observability across model providers.
 - [SkillBoss](https://skillboss.co) - OpenAI-compatible gateway that routes requests to models from multiple providers through one API.
+- [SuperToken](https://supertoken.id/en/) - Prepaid OpenAI- and Anthropic-compatible multi-model API marketplace offering 20 active models behind one endpoint, paid via flat time or non-expiring token packs (QRIS, debit cards, Virtual Account, USDC).
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) - Hosted gateway giving one endpoint for many model providers, with routing, fallbacks and usage observability.
 
 ### Benchmarks & leaderboards
