@@ -1038,6 +1038,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Coursera](https://www.coursera.org) - Online course platform hosting university and industry programs, including widely used machine learning courses.
 - [DeepLearning.AI](https://www.deeplearning.ai) - Andrew Ng's education company offering courses and specializations on machine learning, deep learning and generative AI.
 - [fast.ai](https://course.fast.ai) - Practical deep learning courses and the fastai library, taught code-first for programmers.
+- [AI Understanding](https://aiunderstanding.org/learn) - Free 501(c)(3) nonprofit AI education hub with 3,000+ plain-language guides, interactive quizzes, a free AI tutor (NOVA), and a verifiable certificate.
 - [Google AI Education](https://ai.google/education/) - Google's collection of learning resources and courses about AI.
 - [Hugging Face Learn](https://huggingface.co/learn) - Hugging Face's courses on language models, agents, diffusion, audio and other machine learning topics.
 - [Learn Agentic Patterns](https://learnagenticpatterns.com) - Interactive curriculum covering agentic AI design patterns with code examples and architecture diagrams.
