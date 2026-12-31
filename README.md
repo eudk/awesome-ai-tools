@@ -1020,6 +1020,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [AI Dev Jobs](https://aidevboard.com) - Job board for AI and ML engineering roles with a REST API and MCP server for agents.
 - [Aural](https://github.com/1146345502/aural-oss) - Open-source, self-hostable AI interview platform for voice, chat and video interviews with adaptive follow-ups and automated reports. `open source` `self-hosted`
 - [bugfree.ai](https://bugfree.ai) - Practice platform for system design and behavioral interviews with AI-generated feedback.
+- [FreshRemoteRoles](https://freshremoteroles.com) - An MCP server and REST API for searching jobs checked for fully remote work and sourced from company career pages.
 - [Interviews by AI](https://interviewsby.ai) - Mock interview practice that generates questions from a job description and gives feedback on your answers.
 - [Resumemind](https://resumemind.com) - Resume builder and analyzer aimed at software engineers.
 - [Rezi](https://www.rezi.ai) - Resume builder that drafts and tailors resumes to job descriptions and checks them for applicant-tracking compatibility.
