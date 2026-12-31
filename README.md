@@ -899,6 +899,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [LLM Optimizer](https://llmopt.metavert.io) - Measures how ChatGPT, Claude, Gemini and Perplexity cite and recommend a brand, with scores and optimization suggestions.
 - [Parse](https://parse.gl) - Tracks how a brand, its competitors and cited sources appear in ChatGPT and Google AI Overviews answers.
 - [PromptEden](https://www.prompteden.com) - Monitors how AI assistants such as ChatGPT, Claude, Gemini and Perplexity describe a brand and which competitors they recommend.
+- [PulseAgent](https://pulseagent.io) - Checks how well AI assistants and search engines parse and cite a website, and highlights visibility gaps with an instant public audit.
 - [RankingRider](https://www.rankingrider.com) - Bulk-optimizes Shopify product titles, descriptions and metadata for search using CSV import and export.
 - [Serplux](https://serplux.com) - SEO platform with rank tracking, AI search visibility reports and task-specific AI agents for digital marketing.
 - [Waldium](https://waldium.com) - Blog platform that generates and publishes posts structured to be cited by AI assistants, with citation tracking.
