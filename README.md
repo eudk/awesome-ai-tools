@@ -731,6 +731,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [VideoGen](https://videogen.io) - Turns prompts, scripts and articles into edited videos with voiceover, subtitles and b-roll.
 - [Vidu](https://www.vidu.com) - ShengShu's video generator for text-, image- and reference-to-video clips with native audio, with an API.
 - [Wan](https://wan.video) - Alibaba's video generation model family; earlier versions were released as open weights.
+- [Zebracat](https://www.zebracat.ai) - Creates short-form videos and UGC ads and publishes them to social media through a web app, plugins, MCP and an API.
 
 ### Avatars & presenters
 
