@@ -407,6 +407,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [Bolt.new](https://bolt.new) - In-browser builder from StackBlitz that generates, runs and deploys web applications from prompts using WebContainers.
 - [Durable](https://durable.com) - Generates a small-business website from a short prompt, with built-in CRM, booking and search visibility tools.
 - [Framer](https://www.framer.com) - Visual website builder with AI page generation, translation and text rewriting.
+- [Frui](https://frui.co) - Turns prompts in AI chats or the web studio into live interactive web apps with saved data and shareable links.
 - [Kleap](https://kleap.co) - Website builder that generates a complete, editable site or app from a plain-language description.
 - [Lovable](https://lovable.dev) - Chat-driven builder that generates and hosts full-stack web applications, with code synced to GitHub.
 - [MyVibe](https://www.myvibe.so) - Hosting service for publishing projects built with AI coding tools such as Claude Code.
