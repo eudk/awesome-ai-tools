@@ -216,6 +216,7 @@ The current models from each major provider. Names change often, so follow each 
 - [AnveVoice](https://anvevoice.app) - Embeddable voice assistant for websites that can navigate pages, fill forms and click elements for visitors.
 - [Dialogflow (Conversational Agents)](https://cloud.google.com/dialogflow) - Google Cloud service for building text and voice conversational agents with flows, intents and generative models.
 - [Keiki](https://onkeiki.com) - Platform for deploying a customer-facing AI agent over iMessage and other messaging channels, with a shared inbox for human takeover.
+- [QuatroChat](https://quatrochat.com) - AI chatbot builder for websites and online shops that answers visitors from the site's pages and hands conversations to a live chat team.
 - [Rasa](https://rasa.com) - Platform and open-source framework for building text and voice conversational assistants.
 
 [Back to contents](#contents) · [Suggest an addition to this category](#contributing)
