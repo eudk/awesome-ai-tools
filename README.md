@@ -1273,6 +1273,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 - [BlackVault](https://github.com/venkat22022202/black-vault) - Proxy gateway that issues revocable tokens to agents and injects real provider API keys server-side. `open source` `self-hosted`
 - [garak](https://github.com/NVIDIA/garak) - Open-source vulnerability scanner that probes LLMs for jailbreaks, prompt injection, data leakage and other failure modes. `open source`
+- [JEV Perspective & Video Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) - Open-source MCP server for Perspective API migration and multimodal short-video safety gating. `open source` `self-hosted`
 - [Lakera](https://www.lakera.ai) - Runtime protection for LLM applications that detects prompt injection, data leakage and unsafe content, plus red-teaming services.
 - [LochBot](https://lochbot.com) - Browser tool that checks LLM system prompts against known prompt-injection patterns and suggests fixes.
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - Open-source toolkit for adding programmable input, output and dialogue guardrails to LLM-based applications. `open source`
