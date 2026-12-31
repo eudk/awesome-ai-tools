@@ -384,6 +384,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 
 - [Aider](https://aider.chat) - Open-source command-line pair programmer that edits files in a local Git repository and commits its changes. `open source`
 - [Amp](https://ampcode.com) - Coding agent for the terminal and editors, originally built at Sourcegraph and now developed by an independent company.
+- [Atlarix](https://www.atlarix.dev) - Coding agent for desktop, terminal and VS Code in which a lead model runs a team of Claude and GPT models that message each other.
 - [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) - Command-line and terminal-UI coding agent that runs open-weight models locally through llama.cpp, with MCP support and local memory. `open source` `self-hosted`
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - Orchestrator that schedules and coordinates multiple CLI coding agents with quality gates and cost tracking. `open source`
 - [Claude Code](https://claude.com/product/claude-code) - Agentic coding tool from Anthropic that reads a codebase, edits files and runs commands from the terminal, IDE, desktop app or web.
