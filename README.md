@@ -900,6 +900,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Parse](https://parse.gl) - Tracks how a brand, its competitors and cited sources appear in ChatGPT and Google AI Overviews answers.
 - [PromptEden](https://www.prompteden.com) - Monitors how AI assistants such as ChatGPT, Claude, Gemini and Perplexity describe a brand and which competitors they recommend.
 - [RankingRider](https://www.rankingrider.com) - Bulk-optimizes Shopify product titles, descriptions and metadata for search using CSV import and export.
+- [Rookzo](https://rookzo.com) - Connects Search Console and GA4 to AI assistants via MCP for SEO analysis with owner approval.
 - [Serplux](https://serplux.com) - SEO platform with rank tracking, AI search visibility reports and task-specific AI agents for digital marketing.
 - [Waldium](https://waldium.com) - Blog platform that generates and publishes posts structured to be cited by AI assistants, with citation tracking.
 - [Writesonic](https://writesonic.com) - Content and SEO platform for drafting articles and tracking brand visibility in AI search results.
