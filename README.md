@@ -974,6 +974,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 ### 3D & games
 
+- [MeshShift](https://meshshift.app/) - Browser-based 3D file converter and image-to-3D generator that exports watertight STL models for 3D printing and CAD workflows.
 - [Meshy](https://www.meshy.ai) - Generates textured 3D models from text or images for games, 3D printing and prototyping.
 - [Rosebud AI](https://rosebud.ai) - Builds browser games and interactive 3D apps from natural-language prompts.
 - [Scenario](https://www.scenario.com) - Generates style-consistent game art and production assets using custom-trained image models.
