@@ -1414,6 +1414,7 @@ These tools are for software you own or are authorized to analyze. Install them 
 - [Free AI Tools JP](https://free-ai-tools.jp) - Japanese-language collection of browser-based AI tools for text, images, transcription and contract review.
 - [Future Tools](https://www.futuretools.io) - Searchable directory of AI tools with news and a newsletter, curated by Matt Wolfe.
 - [StackBuilt](https://stackbuilt.co) - Curated AI tool stacks and reviews aimed at solo founders.
+- [WarpNav](https://warpnav.com/) - Chinese-language directory that helps readers find and compare AI tools and open-source projects.
 
 ### Communities & newsletters
 
