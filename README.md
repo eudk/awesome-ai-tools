@@ -830,6 +830,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 - [AI Dictation](https://aidictation.com) - Voice-to-text app for macOS, Windows, iOS and Android with offline recognition on supported devices and optional cloud cleanup.
 - [Cue](https://heycue.io) - Desktop voice app for macOS and Windows with push-to-talk dictation and meeting transcription, polishing text with a local model.
+- [DailyVox](https://getdailyvox.com) - Voice journal for iPhone, iPad and Android that transcribes spoken entries on the device and lets you ask questions of past entries.
 - [Deepgram](https://deepgram.com) - Speech-to-text, text-to-speech and voice-agent APIs for developers.
 - [EKHOS AI](https://ekhos.ai) - Transcribes audio and video files and live recordings, with a built-in proofreading editor.
 - [Nuance](https://www.nuance.com) - Microsoft-owned speech recognition company behind Dragon dictation and clinical documentation software.
