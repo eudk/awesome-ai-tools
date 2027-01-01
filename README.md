@@ -820,6 +820,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Modulate](https://modulate.ai) - Voice intelligence company whose ToxMod product detects toxic behavior in game and platform voice chat for moderators.
 - [Murf AI](https://murf.ai) - Text-to-speech studio with a library of voices for voiceovers, plus voice cloning, dubbing and an API.
 - [NaturalReader](https://www.naturalreaders.com) - Text-to-speech reader for documents, web pages and ebooks, with apps and a browser extension.
+- [PaperAloud](https://paperaloud.xiaomidi.fun) - Browser-local neural text-to-speech reader for multi-column academic PDFs that strips headers, footnotes and inline citations before speaking.
 - [ReadSpeaker](https://www.readspeaker.com) - Text-to-speech for websites, learning platforms and embedded devices, with custom voice development.
 - [Resemble AI](https://www.resemble.ai) - Voice cloning and speech synthesis platform with real-time voice conversion and deepfake audio detection.
 - [Speechify](https://www.speechify.com) - Reads documents, web pages and books aloud with natural-sounding voices across mobile, desktop and browser.
