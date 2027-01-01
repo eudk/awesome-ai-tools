@@ -949,6 +949,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 ### Browser extensions
 
+- [AI Chat Utilities](https://aichatutilities.com) - Keeps chats from ChatGPT, Claude, Gemini and Grok in one set of folders with a shared search and export.
 - [MemoryPlugin](https://www.memoryplugin.com) - Shares long-term memory across ChatGPT, Claude, Gemini and other AI tools through a browser extension and MCP server.
 
 ### Everyday utilities
