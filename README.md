@@ -1023,6 +1023,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Interviews by AI](https://interviewsby.ai) - Mock interview practice that generates questions from a job description and gives feedback on your answers.
 - [Resumemind](https://resumemind.com) - Resume builder and analyzer aimed at software engineers.
 - [Rezi](https://www.rezi.ai) - Resume builder that drafts and tailors resumes to job descriptions and checks them for applicant-tracking compatibility.
+- [Road to Offer](https://www.roadtooffer.com/ai-case-interview-simulator) - Voice and guided AI mock case interview simulator for management consulting prep with exhibits, drills and scored feedback.
 
 [Back to contents](#contents) · [Suggest an addition to this category](#contributing)
 
