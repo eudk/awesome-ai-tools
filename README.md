@@ -747,6 +747,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [CapCut](https://www.capcut.com) - Video editor for mobile, desktop and web with auto-captions, templates and built-in generative tools.
 - [Captions](https://www.captions.ai) - Mobile and web video app for talking-head content with auto-captions, editing and generated presenters.
 - [ClipSpeedAI](https://clipspeed.ai) - Finds highlight moments in long videos and exports them as short clips for streamers and creators.
+- [CutVoke](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor with a shared timeline that humans and AI coding agents edit together over MCP. `open source` `self-hosted`
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) - Professional video editing, color grading and audio suite with machine-learning masking, transcription and upscaling.
 - [Descript](https://www.descript.com) - Edits video and podcasts by editing the transcript, with transcription, filler-word removal and voice tools.
 - [FlexClip](https://www.flexclip.com) - Online video maker with templates plus AI text-to-video, script, subtitle and voiceover tools.
