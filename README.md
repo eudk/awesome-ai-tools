@@ -661,6 +661,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [TouchRetouch](https://www.adva-soft.com/touchretouch/) - Mobile app for removing unwanted objects, lines and blemishes from photos.
 - [VSCO](https://www.vsco.co) - Photography app and community with film-style presets and editing tools for photos and video.
 - [Waifu2x](https://waifu2x.udp.jp) - Online demo of the waifu2x upscaler for enlarging and denoising anime-style art and photos.
+- [WOBverse](https://wobverse.com) - Browser-based photo editor and animator with on-device object removal, background cutout, upscaling, color styles, and GIF or video export.
 - [YouCam Makeup](https://www.perfectcorp.com/consumer/apps/ymk) - Virtual makeup and selfie retouching app with real-time try-on of beauty looks.
 
 ### Avatars, headshots & portraits
