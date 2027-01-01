@@ -847,6 +847,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 - [Adobe Podcast](https://podcast.adobe.com) - Browser tools for recording and cleaning up spoken audio, including Enhance Speech for removing background noise and echo.
 - [AI Mastering](https://aimastering.com) - Automated online audio mastering service with an API and an open-source mastering algorithm.
+- [Duostem](https://duostem.app) - Separates vocals, drums, bass and instruments from audio or video files and detects tempo and musical key in the browser.
 - [LALAL.AI](https://www.lalal.ai) - Separates vocals, instruments and noise from audio and video files.
 - [LANDR](https://www.landr.com) - Automated mastering service combined with distribution, plugins, samples and collaboration tools for musicians.
 - [Moises](https://moises.ai) - Practice app for musicians that separates stems, detects chords and changes pitch or tempo.
