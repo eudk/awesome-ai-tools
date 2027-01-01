@@ -887,6 +887,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [DeepTranslate](https://deeptranslate.ai) - Browser extension for bilingual web page translation, with tools for translating documents and video subtitles.
 - [LocalePack](https://localepack.app) - Translates locale files for browser extensions, Next.js, i18next and vue-i18n while preserving placeholders and structure.
 - [NitroTranslate](https://nitrotranslate.com) - Human translation service with an API that AI agents can order from and pay through the Machine Payments Protocol.
+- [PixTranslator](https://pixtranslator.com) - Translates text inside images, comics, product photos, and scanned PDFs via a web editor, Chrome extension, and REST API.
 - [Reverso](https://www.reverso.net) - Translation tool that shows words and phrases in context, with a browser extension and language-learning features.
 
 ### SEO & AI visibility
