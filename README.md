@@ -662,6 +662,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [VSCO](https://www.vsco.co) - Photography app and community with film-style presets and editing tools for photos and video.
 - [Waifu2x](https://waifu2x.udp.jp) - Online demo of the waifu2x upscaler for enlarging and denoising anime-style art and photos.
 - [YouCam Makeup](https://www.perfectcorp.com/consumer/apps/ymk) - Virtual makeup and selfie retouching app with real-time try-on of beauty looks.
+- [SameFont AI](https://samefontai.com) - Replaces or removes text inside images while preserving the original font, with local zero-upload screenshot redaction.
 
 ### Avatars, headshots & portraits
 
