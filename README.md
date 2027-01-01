@@ -1296,6 +1296,7 @@ These tools are for software you own or are authorized to analyze. Install them 
 - [GPTZero](https://gptzero.me) - Detects likely AI-written text for educators and publishers, with sentence-level highlighting.
 - [Originality.ai](https://originality.ai) - AI-text detection, plagiarism and fact-checking tool aimed at publishers and content teams.
 - [Pangram](https://www.pangram.com) - AI-text detector for educators, publishers and trust-and-safety teams.
+- [Sonicert](https://sonicert.com/is-this-song-ai) - AI music detector with timestamped waveform analysis, C2PA metadata inspection, locally verifiable SHA-256 receipts and a public 211-track open-source detector benchmark.
 - [SynthID Detector](https://deepmind.google/models/synthid/) - Google's watermarking system and portal for checking whether media carries a SynthID watermark.
 
 [Back to contents](#contents) · [Suggest an addition to this category](#contributing)
