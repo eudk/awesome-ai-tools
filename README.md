@@ -318,6 +318,7 @@ The current models from each major provider. Names change often, so follow each 
 - [Portkey](https://portkey.ai) - AI gateway and control plane for routing, guardrails, caching and observability across model providers.
 - [SkillBoss](https://skillboss.co) - OpenAI-compatible gateway that routes requests to models from multiple providers through one API.
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) - Hosted gateway giving one endpoint for many model providers, with routing, fallbacks and usage observability.
+- [Veselo AI](https://veselo.ai/en/) - Unified OpenAI- and Anthropic-compatible API gateway to 306+ text, video, image, TTS, music, STT, and rerank models, plus a keyless OAuth 2.1 remote MCP server.
 
 ### Benchmarks & leaderboards
 
