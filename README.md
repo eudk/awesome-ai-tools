@@ -311,6 +311,7 @@ The current models from each major provider. Names change often, so follow each 
 
 - [Bifrost](https://github.com/maximhq/bifrost) - Open-source, OpenAI-compatible LLM gateway written in Go with multi-provider routing, failover, usage controls and MCP support. `open source` `self-hosted`
 - [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers) - Hugging Face service that routes requests for Hub models to partner inference providers through one API and bill.
+- [Jarbird](https://jarbird.com) - OpenRouter-compatible API for Claude and GPT models that routes across independent inference providers at lower token cost (free starter credits, pay-as-you-go capped at OpenRouter list price).
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source Python SDK and proxy server that exposes many model providers behind one OpenAI-compatible interface. `open source` `self-hosted`
 - [Manifest](https://manifest.build) - Open-source LLM router that sends each agent request to the cheapest capable model, built for OpenClaw and OpenAI-compatible agents. `open source` `self-hosted`
 - [OmniRoute](https://github.com/diegosouzapw/OmniRoute) - Self-hostable AI gateway with cascading fallback and load balancing across OpenAI, Anthropic, Google and local model providers.
