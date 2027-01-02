@@ -470,6 +470,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [Incredible](https://www.incredible.one) - Desktop agent for Mac and Windows that works across the browser, local files and connected apps, pausing for approval before sensitive actions.
 - [Kortix](https://github.com/kortix-ai/suna) - Open-source platform for running AI agents with skills, memory and connectors, each session in an isolated Linux environment; self-hosted or managed. `open source` `self-hosted`
 - [Manus](https://manus.im) - Cloud agent that carries out multi-step tasks in a sandbox with a browser, shell and file system.
+- [Notchi](https://notch.website) - Local-first personal AI for Mac that combines chat, web search and connected apps in one conversation, with managed models or your own API keys (BYOK).
 - [OpenFang](https://github.com/RightNow-AI/openfang) - Agent operating system written in Rust that ships as a single binary and runs scheduled autonomous agents. `open source` `self-hosted`
 - [Orkas](https://orkas.ai) - Desktop workspace where a coordinating agent plans work and dispatches specialist agents, storing data and API keys on the user's machine. `open source`
 - [Perplexity Computer](https://www.perplexity.ai/hub/blog/introducing-perplexity-computer) - Cloud agent from Perplexity that splits a goal into subtasks and routes them to different AI models.
