@@ -1391,6 +1391,7 @@ These tools are for software you own or are authorized to analyze. Install them 
 - [Aurcue](https://www.aurcue.com) - Style assistant that suggests colors, outfits, hairstyles and glasses from a single photo.
 - [Misread](https://misread.io) - Scans messages and emails for manipulation tactics such as gaslighting and flags the patterns it finds.
 - [Songs Like X](https://songslikex.com) - Builds playlists of similar tracks from a song you choose and saves them to Spotify.
+- [StarMeet](https://star-meet.com) - Grounded astrology and self-reflection assistant that computes Western, Vedic, and astrocartography coordinates on NASA JPL DE440 before answering questions.
 
 ### Other niches
 
