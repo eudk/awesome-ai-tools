@@ -1021,6 +1021,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 - [Aural](https://github.com/1146345502/aural-oss) - Open-source, self-hostable AI interview platform for voice, chat and video interviews with adaptive follow-ups and automated reports. `open source` `self-hosted`
 - [bugfree.ai](https://bugfree.ai) - Practice platform for system design and behavioral interviews with AI-generated feedback.
 - [Interviews by AI](https://interviewsby.ai) - Mock interview practice that generates questions from a job description and gives feedback on your answers.
+- [NextCV](https://nextcv.net) - Scores a CV against a job ad, lists the missing keywords and rewrites the CV and cover letter for that job.
 - [Resumemind](https://resumemind.com) - Resume builder and analyzer aimed at software engineers.
 - [Rezi](https://www.rezi.ai) - Resume builder that drafts and tailors resumes to job descriptions and checks them for applicant-tracking compatibility.
 
