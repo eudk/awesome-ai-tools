@@ -1411,6 +1411,7 @@ These tools are for software you own or are authorized to analyze. Install them 
 - [AssistantHunt](https://assistanthunt.com) - Directory for discovering custom GPTs and AI assistants.
 - [BestAIFor.com](https://bestaifor.com) - Directory of AI tools and apps organized by use case.
 - [bestAIpacks](https://bestaipacks.com) - Directory of AI tools organized by category with reviewed picks.
+- [daobt](https://daobt.com/) - Directory of AI coding and developer tools with pricing, features, pros and cons, FAQs and comparisons.
 - [Free AI Tools JP](https://free-ai-tools.jp) - Japanese-language collection of browser-based AI tools for text, images, transcription and contract review.
 - [Future Tools](https://www.futuretools.io) - Searchable directory of AI tools with news and a newsletter, curated by Matt Wolfe.
 - [StackBuilt](https://stackbuilt.co) - Curated AI tool stacks and reviews aimed at solo founders.
