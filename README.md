@@ -950,6 +950,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 ### Browser extensions
 
 - [MemoryPlugin](https://www.memoryplugin.com) - Shares long-term memory across ChatGPT, Claude, Gemini and other AI tools through a browser extension and MCP server.
+- [ThreadPress](https://chromewebstore.google.com/detail/dbfehcccjmbiiffcnmoflacpchfbnoab) - Exports ChatGPT, Claude, Gemini, DeepSeek, Perplexity and Grok conversations locally in the browser to clean Markdown (with LaTeX), PDF and Word.
 
 ### Everyday utilities
 
