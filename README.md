@@ -655,6 +655,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [Pixlr](https://pixlr.com) - Browser-based photo editor and design suite with generative fill, background removal and image generation.
 - [Prisma](https://prisma-ai.com) - Turns photos into artworks using AI filters.
 - [Remini](https://www.remini.ai) - Mobile and web app that restores and sharpens old, blurry or low-resolution photos and videos.
+- [remove.ac](https://remove.ac) - Dual-engine background removal web studio and HTTP API with local browser batching and cloud HD processing.
 - [Remove.bg](https://www.remove.bg) - Removes image backgrounds automatically, with an API and plugins for design tools.
 - [Snapseed](https://play.google.com/store/apps/details?id=com.niksoftware.snapseed) - Google's mobile photo editor with selective adjustments, healing and filter tools.
 - [Topaz Labs](https://www.topazlabs.com) - Desktop and cloud software for upscaling, denoising and sharpening photos and video.
