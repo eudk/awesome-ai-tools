@@ -535,6 +535,7 @@ Skills, plugins and MCP servers run with your agent's permissions. Review the so
 - [Langflow](https://www.langflow.org) - Open-source visual builder for agent and RAG workflows that can be exported as APIs or MCP servers. `open source` `self-hosted`
 - [MindPal](https://mindpal.space) - No-code platform for building AI agents and multi-agent workflows for business tasks.
 - [n8n](https://n8n.io) - Source-available workflow automation platform with a visual editor, code steps and AI agent nodes that can be self-hosted. `self-hosted`
+- [n8n-nodes-ywave](https://github.com/yuanweizhang94-crypto/n8n-nodes-ywave) - Open-source n8n community node for asynchronous AI video and image generation pipelines with built-in polling and workflow templates. `open source`
 - [Zapier](https://zapier.com) - Automation platform connecting thousands of apps, with AI steps, agents and chatbots available inside workflows.
 
 ### Browser & web agents
