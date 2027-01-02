@@ -417,6 +417,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 
 - [agent-qa](https://github.com/vostride/agent-qa) - QA harness that runs natural-language web and mobile tests with an agent that retains memory between runs.
 - [CodeRabbit](https://www.coderabbit.ai) - Automated reviewer that comments on pull requests with line-level findings and suggested fixes.
+- [free-ai-tools-collection](https://github.com/lih496242/free-ai-tools-collection) - Fault-injection tested guardrail tools for LLM, MCP and API failures that return wrong results instead of errors. `open source`
 - [Greptile](https://www.greptile.com) - Pull-request reviewer that indexes the whole codebase to find bugs and explain them in review comments.
 - [OpenRabbit](https://github.com/aryanbrite/openrabbit) - Self-hosted AI reviewer for GitHub pull requests that runs inside GitHub Actions. `open source` `self-hosted`
 - [OrcaCode Review](https://github.com/Continuum-AI-Corp/orca-code-review) - GitHub Action that posts AI review findings inline on pull requests and can fail the check on high-severity issues. `open source`
