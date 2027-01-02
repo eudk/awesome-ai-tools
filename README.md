@@ -1160,6 +1160,7 @@ Most of these models can also be used through an API on hosts such as fal and Re
 
 - [Duolingo Max](https://www.duolingo.com) - Duolingo subscription tier adding conversation practice and answer explanations powered by language models.
 - [Khanmigo](https://www.khanmigo.ai) - Khan Academy's tutor and teaching assistant that guides students through problems instead of giving answers.
+- [Kuaimian AI](https://kuaimianai.com) - Interview preparation workspace for Chinese job seekers with AI resume feedback, mock interviews, real-time prompts and coding review.
 - [LearnClash](https://learnclash.com) - Quiz game with one-on-one duels on any topic, player rankings and spaced repetition.
 - [Learnly AI](https://learnlyai.co.uk) - Study assistant for students offering note-taking, essay help and presentation generation.
 - [Slate](https://slateup.ai) - Generates a course on a chosen topic and simulates AI classmates that ask questions and quiz the learner.
